@@ -6,44 +6,30 @@ import { GuiaPage } from './pages/Guia'
 import { LeccionOperatorPage } from './pages/LeccionOperator'
 import { LeccionProjectorPage } from './pages/LeccionProjector'
 import { BibliaOperatorPage } from './pages/BibliaOperator'
+import { LETRAS_JUVENIL, LETRAS_SMI } from './lib/letras'
 import type { Hymn, HymnSection } from './types'
 
-function normalizeSmi(raw: unknown): Hymn[] {
-  return raw as Hymn[]
-}
-
-interface JuvenilEstrofa { id: number; numero: number; texto: string; tiempo: number }
-interface JuvenilHymn {
-  numero: number; titulo: string; tono: string | null
-  autores: { musica: string | null; letra: string | null } | null
-  estrofas: JuvenilEstrofa[]
-}
-
-function normalizeJuvenil(raw: unknown): Hymn[] {
-  const { himnos } = raw as { himnos: JuvenilHymn[] }
-  return himnos.map(h => ({
-    number: h.numero,
-    title: h.titulo,
-    musicNote: h.tono ?? '',
-    author: h.autores?.letra ?? undefined,
-    content: [...h.estrofas].sort((a, b) => a.id - b.id).map((e): HymnSection => ({
-      type: e.numero === 0 ? 'chorus' : 'stanza',
-      number: e.numero > 0 ? e.numero : undefined,
-      text: e.texto,
-    })),
+// Las letras de la app (smi y juvenil) ya vienen como Hymn[]; los coros traen number: null.
+function normalize(raw: unknown): Hymn[] {
+  return (raw as Hymn[]).map(h => ({
+    ...h,
+    content: h.content.map((c): HymnSection => ({ ...c, number: c.number ?? undefined })),
   }))
 }
 
 export default function App() {
-  const { hymns: hymnsSmi, loading: loadingSmi } = useHymns('/himnos_v2.json', normalizeSmi)
-  const { hymns: hymnsJuvenil, loading: loadingJuvenil } = useHymns('/himnos-juvenil.json', normalizeJuvenil)
+  const { hymns: hymnsSmi, loading: loadingSmi, error: errorSmi } = useHymns(LETRAS_SMI, normalize)
+  const { hymns: hymnsJuvenil, loading: loadingJuvenil, error: errorJuvenil } = useHymns(LETRAS_JUVENIL, normalize)
+  const error = errorSmi || errorJuvenil
 
-  if (loadingSmi || loadingJuvenil) {
+  if (loadingSmi || loadingJuvenil || error) {
     return (
       <div className="min-h-screen flex items-center justify-center" style={{ background: '#0E1014', color: '#E3B260', fontFamily: 'Atkinson Hyperlegible, sans-serif' }}>
         <div className="text-center">
           <div className="text-2xl font-bold mb-2">Himnario SMI</div>
-          <div className="text-sm opacity-60">Cargando himnos…</div>
+          <div className="text-sm opacity-60">
+            {error ? 'No se pudieron cargar las letras. Conéctate a internet una vez para guardarlas.' : 'Cargando himnos…'}
+          </div>
         </div>
       </div>
     )

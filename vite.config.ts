@@ -9,7 +9,7 @@ export default defineConfig({
     tailwindcss(),
     VitePWA({
       registerType: 'autoUpdate',
-      includeAssets: ['himnos_v2.json', 'himnos-juvenil.json', 'favicon.svg'],
+      includeAssets: ['favicon.svg'],
       manifest: {
         name: 'Himnario SMI',
         short_name: 'Himnario',
@@ -36,12 +36,20 @@ export default defineConfig({
             options: { cacheName: 'gstatic-fonts-cache', expiration: { maxEntries: 10, maxAgeSeconds: 60 * 60 * 24 * 365 } },
           },
           {
-            urlPattern: /\/himnos.*\.json$/i,
-            handler: 'CacheFirst',
-            options: { cacheName: 'himnos-cache' },
+            // Letras de la app (himnario.impartela.org/letras/v1/): abre con la copia guardada
+            // y la actualiza en segundo plano; una corrección se ve la siguiente vez que se abre.
+            // Para otro dominio Workbox exige que la expresión empiece en el inicio de la URL.
+            urlPattern: /^https:\/\/himnario\.impartela\.org\/letras\/v1\/[^/]+\.json$/i,
+            handler: 'StaleWhileRevalidate',
+            options: { cacheName: 'letras-cache' },
           },
         ],
       },
     }),
   ],
+  server: {
+    proxy: {
+      '/letras': { target: 'https://himnario.impartela.org', changeOrigin: true },
+    },
+  },
 })
