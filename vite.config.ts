@@ -38,8 +38,9 @@ export default defineConfig({
           {
             // Letras de la app (himnario.impartela.org/letras/v1/): abre con la copia guardada
             // y la actualiza en segundo plano; una corrección se ve la siguiente vez que se abre.
-            // Para otro dominio Workbox exige que la expresión empiece en el inicio de la URL.
-            urlPattern: /^https:\/\/himnario\.impartela\.org\/letras\/v1\/[^/]+\.json$/i,
+            // Función (no expresión): vale para cualquier dominio de letras (VITE_LETRAS_URL).
+            // El nombre de la caché debe coincidir con LETRAS_CACHE en src/lib/letras.ts.
+            urlPattern: ({ url }) => url.pathname.startsWith('/letras/v1/') && url.pathname.endsWith('.json'),
             handler: 'StaleWhileRevalidate',
             options: { cacheName: 'letras-cache' },
           },
