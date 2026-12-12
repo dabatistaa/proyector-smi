@@ -74,8 +74,8 @@
       "compas": null,
       "versiculo": "1 Crónicas 16:24",
       "autores": {
-        "musica": "Yapci Trujillo ",
-        "letra": "Yapci Trujillo "
+        "musica": "Yapci Trujillo",
+        "letra": "Yapci Trujillo"
       },
       "estrofas": [
         {
@@ -119,7 +119,7 @@
         {
           "id": 11,
           "numero": 2,
-          "texto": "Dedicaré mi vida\npara darte la gloria,\nelevaré mi voz a ti.\nComo Bartimeo\ndeseo seguirte, Señor.\nCual a Pablo \nquita mis escamas\ny déjame ver tu luz,\ntocar tu manto y sanar,\na tu palabra creer,\ntomar mi lecho y andar.\n",
+          "texto": "Dedicaré mi vida\npara darte la gloria,\nelevaré mi voz a ti.\nComo Bartimeo\ndeseo seguirte, Señor.\nCual a Pablo\nquita mis escamas\ny déjame ver tu luz,\ntocar tu manto y sanar,\na tu palabra creer,\ntomar mi lecho y andar.\n",
           "tiempo": 0
         }
       ]
@@ -127,7 +127,7 @@
     {
       "id": 5,
       "numero": 5,
-      "titulo": "Venid, adoremos ",
+      "titulo": "Venid, adoremos",
       "tono": "Mi m",
       "compas": null,
       "versiculo": "Salmo 95:6",
@@ -139,7 +139,7 @@
         {
           "id": 12,
           "numero": 1,
-          "texto": "Venid, adoremos y postrémonos; \narrodillémonos, \ndelante de Jehová nuestro Hacedor.\n",
+          "texto": "Venid, adoremos y postrémonos;\narrodillémonos,\ndelante de Jehová nuestro Hacedor.\n",
           "tiempo": 0
         }
       ]
@@ -332,8 +332,8 @@
       "compas": null,
       "versiculo": "Mateo 18:20",
       "autores": {
-        "musica": "Keila Murua ",
-        "letra": "Keila Murua "
+        "musica": "Keila Murua",
+        "letra": "Keila Murua"
       },
       "estrofas": [
         {
@@ -377,7 +377,7 @@
         {
           "id": 32,
           "numero": 1,
-          "texto": " Por el año que empezó,\npor la vida que me das,\nagradezco, oh Padre, lo que tengo.\nPor los días que vendrán\ncon sus cargas y algo más,\nagradezco, oh Padre, lo que tengo;\npues todo tú me das.\n",
+          "texto": "Por el año que empezó,\npor la vida que me das,\nagradezco, oh Padre, lo que tengo.\nPor los días que vendrán\ncon sus cargas y algo más,\nagradezco, oh Padre, lo que tengo;\npues todo tú me das.\n",
           "tiempo": 0
         },
         {
@@ -409,7 +409,7 @@
         {
           "id": 35,
           "numero": 1,
-          "texto": " De todo pueblo y región,\nvenimos todos hoy;\ncon humilde corazón, a adorarte, Salvador.\nMe encontraste cuando estaba perdido,\nme encontraste sin camino,\nme encontraste y me guiaste,\nme enseñaste a alabarte.\n",
+          "texto": "De todo pueblo y región,\nvenimos todos hoy;\ncon humilde corazón, a adorarte, Salvador.\nMe encontraste cuando estaba perdido,\nme encontraste sin camino,\nme encontraste y me guiaste,\nme enseñaste a alabarte.\n",
           "tiempo": 0
         },
         {
@@ -460,8 +460,8 @@
       "compas": null,
       "versiculo": "Salmos 95:1",
       "autores": {
-        "musica": "Rosa Beatriz Seifrid ",
-        "letra": "Rosa Beatriz Seifrid "
+        "musica": "Rosa Beatriz Seifrid",
+        "letra": "Rosa Beatriz Seifrid"
       },
       "estrofas": [
         {
@@ -499,7 +499,7 @@
         {
           "id": 43,
           "numero": 1,
-          "texto": "Nuevas culturas, culturas distintas.\nTodos con algo en común: venimos a adorar .\nLas fronteras ya no están y tu amor nos une más.\n",
+          "texto": "Nuevas culturas, culturas distintas.\nTodos con algo en común: venimos a adorar.\nLas fronteras ya no están y tu amor nos une más.\n",
           "tiempo": 0
         },
         {
@@ -563,7 +563,7 @@
         {
           "id": 50,
           "numero": 2,
-          "texto": "Por ti, Señor, hay grandeza en las cumbres;\npor ti, Señor, aún podemos amar;\npor ti, Señor, hay cascadas y valles,\npor ti, mi Dios, es feliz mi cantar.\nDe belleza tu naturaleza estalla,\ncada cosa te alaba, ¡oh Creador!\nTodo hiciste para cada ser humano.\n¡Gracias, Padre, por tu infinito amor! \n",
+          "texto": "Por ti, Señor, hay grandeza en las cumbres;\npor ti, Señor, aún podemos amar;\npor ti, Señor, hay cascadas y valles,\npor ti, mi Dios, es feliz mi cantar.\nDe belleza tu naturaleza estalla,\ncada cosa te alaba, ¡oh Creador!\nTodo hiciste para cada ser humano.\n¡Gracias, Padre, por tu infinito amor!\n",
           "tiempo": 0
         },
         {
@@ -582,8 +582,8 @@
       "compas": null,
       "versiculo": "Eclesiastés 3:11",
       "autores": {
-        "musica": "Sharon Gutiérrez ",
-        "letra": "Sharon Gutiérrez "
+        "musica": "Sharon Gutiérrez",
+        "letra": "Sharon Gutiérrez"
       },
       "estrofas": [
         {
@@ -673,7 +673,7 @@
         {
           "id": 59,
           "numero": 0,
-          "texto": "Es sufrido y benigno el amor,\nno se jacta, y no envidia, el amor.\nNada hace de lo indebido, \nnada busca para sí.\nNo se irrita, no se altera el amor;\nno se goza de lo injusto, el amor.\nNunca guardará rencores,\nnunca se envanecerá.\n",
+          "texto": "Es sufrido y benigno el amor,\nno se jacta, y no envidia, el amor.\nNada hace de lo indebido,\nnada busca para sí.\nNo se irrita, no se altera el amor;\nno se goza de lo injusto, el amor.\nNunca guardará rencores,\nnunca se envanecerá.\n",
           "tiempo": 0
         },
         {
@@ -698,8 +698,8 @@
       "compas": null,
       "versiculo": "Colosenses 1:16",
       "autores": {
-        "musica": "Rubén Correa ",
-        "letra": "Rubén Correa "
+        "musica": "Rubén Correa",
+        "letra": "Rubén Correa"
       },
       "estrofas": [
         {
@@ -730,8 +730,8 @@
       "compas": null,
       "versiculo": "Salmo 24:1",
       "autores": {
-        "musica": "Elionahí Bernal ",
-        "letra": "Elionahí Bernal "
+        "musica": "Elionahí Bernal",
+        "letra": "Elionahí Bernal"
       },
       "estrofas": [
         {
@@ -794,8 +794,8 @@
       "compas": null,
       "versiculo": "Oseas 11:4",
       "autores": {
-        "musica": "Ismael Correa ",
-        "letra": "Ismael Correa "
+        "musica": "Ismael Correa",
+        "letra": "Ismael Correa"
       },
       "estrofas": [
         {
@@ -820,8 +820,8 @@
       "compas": null,
       "versiculo": "Ezequiel 36:26",
       "autores": {
-        "musica": "Yapci Trujillo ",
-        "letra": "Yapci Trujillo "
+        "musica": "Yapci Trujillo",
+        "letra": "Yapci Trujillo"
       },
       "estrofas": [
         {
@@ -839,7 +839,7 @@
         {
           "id": 75,
           "numero": 2,
-          "texto": "Sólo con una palabra tuya\npuedes resolver cualquier problema.\nY aunque tu poder no tiene límites,\ntú nunca me obligaste a creer.\nY ese es el milagro más difícil,\nque, a pesar de toda evidencia,\nnos cuesta aún creer rendirnos a tus pies,\ny entregarte todo el corazón. \n",
+          "texto": "Sólo con una palabra tuya\npuedes resolver cualquier problema.\nY aunque tu poder no tiene límites,\ntú nunca me obligaste a creer.\nY ese es el milagro más difícil,\nque, a pesar de toda evidencia,\nnos cuesta aún creer rendirnos a tus pies,\ny entregarte todo el corazón.\n",
           "tiempo": 0
         }
       ]
@@ -859,13 +859,13 @@
         {
           "id": 77,
           "numero": 0,
-          "texto": "Entre toda la creación\nla naturaleza es monumento de tu amor\nque muestra tu poder.\nLas aves al cantar\nvuelan por el cielo azul,\ny con su trinar feliz\nte alaban, oh Señor. \nMi Dios\n",
+          "texto": "Entre toda la creación\nla naturaleza es monumento de tu amor\nque muestra tu poder.\nLas aves al cantar\nvuelan por el cielo azul,\ny con su trinar feliz\nte alaban, oh Señor.\nMi Dios\n",
           "tiempo": 0
         },
         {
           "id": 76,
           "numero": 1,
-          "texto": "Sólo con una palabra tuya\npuedes resolver cualquier problema.\nY aunque tu poder no tiene límites,\ntú nunca me obligaste a creer.\nY ese es el milagro más difícil,\nque, a pesar de toda evidencia,\nnos cuesta aún creer rendirnos a tus pies,\ny entregarte todo el corazón. \n",
+          "texto": "Sólo con una palabra tuya\npuedes resolver cualquier problema.\nY aunque tu poder no tiene límites,\ntú nunca me obligaste a creer.\nY ese es el milagro más difícil,\nque, a pesar de toda evidencia,\nnos cuesta aún creer rendirnos a tus pies,\ny entregarte todo el corazón.\n",
           "tiempo": 0
         },
         {
@@ -884,8 +884,8 @@
       "compas": null,
       "versiculo": "Jeremías 31:3",
       "autores": {
-        "musica": "Yapci Trujillo ",
-        "letra": "Yapci Trujillo "
+        "musica": "Yapci Trujillo",
+        "letra": "Yapci Trujillo"
       },
       "estrofas": [
         {
@@ -922,8 +922,8 @@
       "compas": null,
       "versiculo": "1 Juan 1:9",
       "autores": {
-        "musica": "Yapci Trujillo ",
-        "letra": "Yapci Trujillo "
+        "musica": "Yapci Trujillo",
+        "letra": "Yapci Trujillo"
       },
       "estrofas": [
         {
@@ -1114,8 +1114,8 @@
       "compas": null,
       "versiculo": "2 Crónicas 7:14",
       "autores": {
-        "musica": "Caress Prado ",
-        "letra": "Caress Prado "
+        "musica": "Caress Prado",
+        "letra": "Caress Prado"
       },
       "estrofas": [
         {
@@ -1224,14 +1224,14 @@
       "compas": null,
       "versiculo": "2 Timoteo 2:22",
       "autores": {
-        "musica": "Omar González ",
-        "letra": "Omar González "
+        "musica": "Omar González",
+        "letra": "Omar González"
       },
       "estrofas": [
         {
           "id": 111,
           "numero": 0,
-          "texto": "Yo quiero ser un joven sabio y prudente\nque de la vida pueda disfrutar \nsin que me acuse mi mente.\nAmar a Jehová y guardar sus\nmandamientos,\nQue con sus fuerzas pueda conquistar\ny la batalla a este mundo ganar.\nQue en Cristo encuentre mi identidad.\n",
+          "texto": "Yo quiero ser un joven sabio y prudente\nque de la vida pueda disfrutar\nsin que me acuse mi mente.\nAmar a Jehová y guardar sus\nmandamientos,\nQue con sus fuerzas pueda conquistar\ny la batalla a este mundo ganar.\nQue en Cristo encuentre mi identidad.\n",
           "tiempo": 0
         },
         {
@@ -1251,13 +1251,13 @@
     {
       "id": 42,
       "numero": 42,
-      "titulo": " Jesús es mi mejor amigo",
+      "titulo": "Jesús es mi mejor amigo",
       "tono": "Re",
       "compas": null,
       "versiculo": "Proverbios 17:17",
       "autores": {
-        "musica": "Deivis Novoa ",
-        "letra": "Deivis Novoa "
+        "musica": "Deivis Novoa",
+        "letra": "Deivis Novoa"
       },
       "estrofas": [
         {
@@ -1282,14 +1282,14 @@
       "compas": null,
       "versiculo": "Juan 15:14",
       "autores": {
-        "musica": "Deivis Novoa ",
-        "letra": "Deivis Novoa "
+        "musica": "Deivis Novoa",
+        "letra": "Deivis Novoa"
       },
       "estrofas": [
         {
           "id": 116,
           "numero": 0,
-          "texto": "Jesús, mi amigo,\ncomo tú no hay,\ncamino y verdad.\nJesús, mi amigo,\navanzando en santidad\nde tu mano yo quiero estar:\nidentificados con Cristo\npara un propósito santo.\nJesús, mi amigo,\ncomo tú no hay, \ncamino y verdad.\nJesús, mi amigo,\navanzando en santidad\nde tu mano yo quiero estar.\n",
+          "texto": "Jesús, mi amigo,\ncomo tú no hay,\ncamino y verdad.\nJesús, mi amigo,\navanzando en santidad\nde tu mano yo quiero estar:\nidentificados con Cristo\npara un propósito santo.\nJesús, mi amigo,\ncomo tú no hay,\ncamino y verdad.\nJesús, mi amigo,\navanzando en santidad\nde tu mano yo quiero estar.\n",
           "tiempo": 0
         },
         {
@@ -1308,8 +1308,8 @@
       "compas": null,
       "versiculo": "Salmo 73:26",
       "autores": {
-        "musica": "Deivis Novoa ",
-        "letra": "Deivis Novoa "
+        "musica": "Deivis Novoa",
+        "letra": "Deivis Novoa"
       },
       "estrofas": [
         {
@@ -1372,20 +1372,20 @@
       "compas": null,
       "versiculo": "Eclesiastés 11:9",
       "autores": {
-        "musica": "Yapci Trujillo ",
-        "letra": "Yapci Trujillo "
+        "musica": "Yapci Trujillo",
+        "letra": "Yapci Trujillo"
       },
       "estrofas": [
         {
           "id": 124,
           "numero": 0,
-          "texto": "Vive la vida intensamente,\ncomo si solo fuera un día.\nCada momento, cada segundo, \ndisfruta de la vida.\nVive amando, vive cantado\ntus sueños y alegrías;\npero que sepas que cuanto hagas,\nel Señor lo juzgará.\n",
+          "texto": "Vive la vida intensamente,\ncomo si solo fuera un día.\nCada momento, cada segundo,\ndisfruta de la vida.\nVive amando, vive cantado\ntus sueños y alegrías;\npero que sepas que cuanto hagas,\nel Señor lo juzgará.\n",
           "tiempo": 0
         },
         {
           "id": 123,
           "numero": 1,
-          "texto": "Ser joven solo pasa una vez,\nel tiempo nunca para de correr.\nLa vida como un lienzo blanco es,\nlo que hagas pintado quedará.\nSer joven es comenzar a volar,\nmil puertas se te abren a la vez. \nDecides quien realmente quieres ser \ny tu alma anhela la libertad.\n",
+          "texto": "Ser joven solo pasa una vez,\nel tiempo nunca para de correr.\nLa vida como un lienzo blanco es,\nlo que hagas pintado quedará.\nSer joven es comenzar a volar,\nmil puertas se te abren a la vez.\nDecides quien realmente quieres ser\ny tu alma anhela la libertad.\n",
           "tiempo": 0
         },
         {
@@ -1411,7 +1411,7 @@
         {
           "id": 127,
           "numero": 1,
-          "texto": "Mi voluntad es tuya;\nmi voluntad, mi ser,\nquiero entregarme a ti, (Jesús),\nsé tú mi guía fiel,\ntoma mi voluntad.\n\nEn mi vida muchas veces,\nhe querido obedecer,\nmas las luchas que en mí existen\nconfunden ya mi ser.\nCuántas veces he soñado \nque las cosas salgan bien\npero con tristeza veo \nque sólo no podré.\n",
+          "texto": "Mi voluntad es tuya;\nmi voluntad, mi ser,\nquiero entregarme a ti, (Jesús),\nsé tú mi guía fiel,\ntoma mi voluntad.\n\nEn mi vida muchas veces,\nhe querido obedecer,\nmas las luchas que en mí existen\nconfunden ya mi ser.\nCuántas veces he soñado\nque las cosas salgan bien\npero con tristeza veo\nque sólo no podré.\n",
           "tiempo": 0
         },
         {
@@ -1435,7 +1435,7 @@
         {
           "id": 132,
           "numero": 103,
-          "texto": "Entrega tu voluntad, \nCristo cambiará tu ser.\nDale hoy tu corazón,\nquitará tu aflicción.\nEntrega tu voluntad.\n",
+          "texto": "Entrega tu voluntad,\nCristo cambiará tu ser.\nDale hoy tu corazón,\nquitará tu aflicción.\nEntrega tu voluntad.\n",
           "tiempo": 0
         }
       ]
@@ -1480,8 +1480,8 @@
       "compas": null,
       "versiculo": "Amós 4:12",
       "autores": {
-        "musica": "Ismael Correa ",
-        "letra": "Ismael Correa "
+        "musica": "Ismael Correa",
+        "letra": "Ismael Correa"
       },
       "estrofas": [
         {
@@ -1526,8 +1526,8 @@
       "compas": null,
       "versiculo": "Hebreos 10:22",
       "autores": {
-        "musica": "Julio López ",
-        "letra": "Julio López "
+        "musica": "Julio López",
+        "letra": "Julio López"
       },
       "estrofas": [
         {
@@ -1558,8 +1558,8 @@
       "compas": null,
       "versiculo": "Isaías 41:9",
       "autores": {
-        "musica": "David León ",
-        "letra": "David León "
+        "musica": "David León",
+        "letra": "David León"
       },
       "estrofas": [
         {
@@ -1622,8 +1622,8 @@
       "compas": null,
       "versiculo": "Romanos 8:9",
       "autores": {
-        "musica": "David León ",
-        "letra": "David León "
+        "musica": "David León",
+        "letra": "David León"
       },
       "estrofas": [
         {
@@ -1641,7 +1641,7 @@
         {
           "id": 150,
           "numero": 2,
-          "texto": "Para salvarme requiero de ti, \ny para ser justo sólo confiar en ti.\nQuiero ir contigo al cielo a vivir \nen esa mansión que has hecho para mí.\n",
+          "texto": "Para salvarme requiero de ti,\ny para ser justo sólo confiar en ti.\nQuiero ir contigo al cielo a vivir\nen esa mansión que has hecho para mí.\n",
           "tiempo": 0
         }
       ]
@@ -1649,7 +1649,7 @@
     {
       "id": 55,
       "numero": 55,
-      "titulo": "Quiero entregarte ",
+      "titulo": "Quiero entregarte",
       "tono": "Re",
       "compas": null,
       "versiculo": "Hebreos 10:22",
@@ -1667,7 +1667,7 @@
         {
           "id": 151,
           "numero": 1,
-          "texto": "Oh, Dios, quiero darte gracias por tu amor;\nalabar tu nombre, buen Señor. \nMi vida entera consagrarla a ti;\nservirte quiero siempre con amor.\nJesús se tú mi guía, ayuda cada día,\nmi voluntad la rindo sólo a ti.\n",
+          "texto": "Oh, Dios, quiero darte gracias por tu amor;\nalabar tu nombre, buen Señor.\nMi vida entera consagrarla a ti;\nservirte quiero siempre con amor.\nJesús se tú mi guía, ayuda cada día,\nmi voluntad la rindo sólo a ti.\n",
           "tiempo": 0
         }
       ]
@@ -1680,8 +1680,8 @@
       "compas": null,
       "versiculo": "Jeremías 31:33",
       "autores": {
-        "musica": "Benjamín Sanabria ",
-        "letra": "Benjamín Sanabria "
+        "musica": "Benjamín Sanabria",
+        "letra": "Benjamín Sanabria"
       },
       "estrofas": [
         {
@@ -1757,13 +1757,13 @@
         {
           "id": 159,
           "numero": 1,
-          "texto": " Disfrazado de amor,\nde felicidad sin fin,\nse presenta ante ti:\nriquezas, amigos, honor,\norgullo y diversión.\n¿A cambio de qué?\nQue seas infiel al Rey de Reyes,\na su santa ley.\n¿Cuál es tu decisión?\n",
+          "texto": "Disfrazado de amor,\nde felicidad sin fin,\nse presenta ante ti:\nriquezas, amigos, honor,\norgullo y diversión.\n¿A cambio de qué?\nQue seas infiel al Rey de Reyes,\na su santa ley.\n¿Cuál es tu decisión?\n",
           "tiempo": 0
         },
         {
           "id": 161,
           "numero": 2,
-          "texto": " El pecado es transgresión\na la santa ley de Dios,\nsi parece bueno hoy,\ncon lágrimas es su final,\na ruina te llevará.\n¿Y qué vas a hacer?\n¿Quieres tú ser fiel al Rey de Reyes\na su santa ley?\n¿Cuál es tu decisión?\n",
+          "texto": "El pecado es transgresión\na la santa ley de Dios,\nsi parece bueno hoy,\ncon lágrimas es su final,\na ruina te llevará.\n¿Y qué vas a hacer?\n¿Quieres tú ser fiel al Rey de Reyes\na su santa ley?\n¿Cuál es tu decisión?\n",
           "tiempo": 0
         }
       ]
@@ -1867,7 +1867,7 @@
     {
       "id": 62,
       "numero": 62,
-      "titulo": " Libérame, Señor",
+      "titulo": "Libérame, Señor",
       "tono": "Do",
       "compas": null,
       "versiculo": "Salmo 32:1,2",
@@ -1899,13 +1899,13 @@
     {
       "id": 63,
       "numero": 63,
-      "titulo": " El tiempo se va",
+      "titulo": "El tiempo se va",
       "tono": "Re",
       "compas": null,
       "versiculo": "Salmo 90:12",
       "autores": {
-        "musica": "Deivis Novoa ",
-        "letra": "Deivis Novoa "
+        "musica": "Deivis Novoa",
+        "letra": "Deivis Novoa"
       },
       "estrofas": [
         {
@@ -1923,7 +1923,7 @@
         {
           "id": 176,
           "numero": 2,
-          "texto": "Cada día su afán traerá, \nmientras tanto hay que luchar.\nCon Jesús la victoria alcanzar,\npoco tiempo queda ya.\n",
+          "texto": "Cada día su afán traerá,\nmientras tanto hay que luchar.\nCon Jesús la victoria alcanzar,\npoco tiempo queda ya.\n",
           "tiempo": 0
         }
       ]
@@ -1957,7 +1957,7 @@
     {
       "id": 65,
       "numero": 65,
-      "titulo": " No desfallezcas",
+      "titulo": "No desfallezcas",
       "tono": "Re",
       "compas": null,
       "versiculo": "Salmo 107:5,6",
@@ -2026,8 +2026,8 @@
       "compas": null,
       "versiculo": "Isaías 40:29",
       "autores": {
-        "musica": "Edwin Nataren ",
-        "letra": "Edwin Nataren "
+        "musica": "Edwin Nataren",
+        "letra": "Edwin Nataren"
       },
       "estrofas": [
         {
@@ -2085,7 +2085,7 @@
     {
       "id": 69,
       "numero": 69,
-      "titulo": " Nunca estoy solo",
+      "titulo": "Nunca estoy solo",
       "tono": "La",
       "compas": null,
       "versiculo": "Deuteronomio 31:6",
@@ -2122,8 +2122,8 @@
       "compas": null,
       "versiculo": "1 Pedro 2:24",
       "autores": {
-        "musica": "Yapci Trujillo ",
-        "letra": "Yapci Trujillo "
+        "musica": "Yapci Trujillo",
+        "letra": "Yapci Trujillo"
       },
       "estrofas": [
         {
@@ -2154,14 +2154,14 @@
       "compas": null,
       "versiculo": "Mateo 7:14",
       "autores": {
-        "musica": "Edwin Nataren ",
-        "letra": "Edwin Nataren "
+        "musica": "Edwin Nataren",
+        "letra": "Edwin Nataren"
       },
       "estrofas": [
         {
           "id": 197,
           "numero": 1,
-          "texto": " Por el camino voy, camino estrecho,\nsagrada y santa paz hay en mi pecho.\nSiguiendo a mi Maestro, es mi modelo,\nVarón perfecto, seguir sus huellas quiero\nhasta llegar al cielo.\nFelicidad me espera al fin de mi jornada,\nallá en el cielo.\n",
+          "texto": "Por el camino voy, camino estrecho,\nsagrada y santa paz hay en mi pecho.\nSiguiendo a mi Maestro, es mi modelo,\nVarón perfecto, seguir sus huellas quiero\nhasta llegar al cielo.\nFelicidad me espera al fin de mi jornada,\nallá en el cielo.\n",
           "tiempo": 0
         },
         {
@@ -2180,8 +2180,8 @@
       "compas": null,
       "versiculo": "Mateo 6:24",
       "autores": {
-        "musica": "David León ",
-        "letra": "David León "
+        "musica": "David León",
+        "letra": "David León"
       },
       "estrofas": [
         {
@@ -2193,7 +2193,7 @@
         {
           "id": 199,
           "numero": 1,
-          "texto": "Ahora debes elegir \na quién fielmente quieres servir;\ny debes tener decisión\nsi quieres vivir en una bella mansión.\n",
+          "texto": "Ahora debes elegir\na quién fielmente quieres servir;\ny debes tener decisión\nsi quieres vivir en una bella mansión.\n",
           "tiempo": 0
         },
         {
@@ -2244,8 +2244,8 @@
       "compas": null,
       "versiculo": "Juan 14:1-6",
       "autores": {
-        "musica": "Alejandro Ramos ",
-        "letra": "Alejandro Ramos "
+        "musica": "Alejandro Ramos",
+        "letra": "Alejandro Ramos"
       },
       "estrofas": [
         {
@@ -2289,13 +2289,13 @@
         {
           "id": 208,
           "numero": 1,
-          "texto": "Triste es vivir sin amor,\nsin el calor de otro ser.\nCuán amargo es el dolor\nsi no hay nadie a quien querer,\nsi no hay nadie a quien querer.\nLa vida se torna gris, \ncesa el canto melodioso,\nno existe un día feliz,\ntodo es oscuro y medroso,\ntodo es oscuro y medroso.\n",
+          "texto": "Triste es vivir sin amor,\nsin el calor de otro ser.\nCuán amargo es el dolor\nsi no hay nadie a quien querer,\nsi no hay nadie a quien querer.\nLa vida se torna gris,\ncesa el canto melodioso,\nno existe un día feliz,\ntodo es oscuro y medroso,\ntodo es oscuro y medroso.\n",
           "tiempo": 0
         },
         {
           "id": 210,
           "numero": 2,
-          "texto": "¡Cuán hermoso es el amor!,\ncrea nobles sentimientos,\ndestruye la sin razón,\neleva los pensamientos,\neleva los pensamientos.\nAmor, amor verdadero,\nyo te anhelo poseer\ny te reclamo sincero:\n¡Transforma todo mi ser! \n¡Transforma todo mi ser!\n",
+          "texto": "¡Cuán hermoso es el amor!,\ncrea nobles sentimientos,\ndestruye la sin razón,\neleva los pensamientos,\neleva los pensamientos.\nAmor, amor verdadero,\nyo te anhelo poseer\ny te reclamo sincero:\n¡Transforma todo mi ser!\n¡Transforma todo mi ser!\n",
           "tiempo": 0
         }
       ]
@@ -2335,13 +2335,13 @@
     {
       "id": 77,
       "numero": 77,
-      "titulo": " Hazme puro, Señor",
+      "titulo": "Hazme puro, Señor",
       "tono": "Si m",
       "compas": null,
       "versiculo": "Ezequiel 36:26",
       "autores": {
-        "musica": "Gladys Fisicaro ",
-        "letra": "Gladys Fisicaro "
+        "musica": "Gladys Fisicaro",
+        "letra": "Gladys Fisicaro"
       },
       "estrofas": [
         {
@@ -2378,8 +2378,8 @@
       "compas": null,
       "versiculo": "Salmo 143:10",
       "autores": {
-        "musica": "Rubén Correa ",
-        "letra": "Rubén Correa "
+        "musica": "Rubén Correa",
+        "letra": "Rubén Correa"
       },
       "estrofas": [
         {
@@ -2436,8 +2436,8 @@
       "compas": null,
       "versiculo": "Efesios 5:2",
       "autores": {
-        "musica": "Rubén Correa ",
-        "letra": "Rubén Correa "
+        "musica": "Rubén Correa",
+        "letra": "Rubén Correa"
       },
       "estrofas": [
         {
@@ -2462,8 +2462,8 @@
       "compas": null,
       "versiculo": "Salmo 51:10",
       "autores": {
-        "musica": "Joel Carmona ",
-        "letra": "Joel Carmona "
+        "musica": "Joel Carmona",
+        "letra": "Joel Carmona"
       },
       "estrofas": [
         {
@@ -2501,7 +2501,7 @@
         {
           "id": 228,
           "numero": 1,
-          "texto": "Hazme de nuevo, Señor,\nvaso nuevo en tu honor. \nHe caído y fragmentos hoy quedan de mí,\nmas tú, el Alfarero, hazme nuevo hoy.\nMoldéame, hazme otra vez,\nobra un milagro en mí,\nhazme de nuevo, Señor.\nHazme de nuevo, Señor.\n",
+          "texto": "Hazme de nuevo, Señor,\nvaso nuevo en tu honor.\nHe caído y fragmentos hoy quedan de mí,\nmas tú, el Alfarero, hazme nuevo hoy.\nMoldéame, hazme otra vez,\nobra un milagro en mí,\nhazme de nuevo, Señor.\nHazme de nuevo, Señor.\n",
           "tiempo": 0
         }
       ]
@@ -2546,8 +2546,8 @@
       "compas": null,
       "versiculo": "Hebreos 6:19",
       "autores": {
-        "musica": "Damaris Hunger ",
-        "letra": "Damaris Hunger "
+        "musica": "Damaris Hunger",
+        "letra": "Damaris Hunger"
       },
       "estrofas": [
         {
@@ -2572,8 +2572,8 @@
       "compas": null,
       "versiculo": "1 Pedro 1:18-19",
       "autores": {
-        "musica": "Yapci Trujillo ",
-        "letra": "Yapci Trujillo "
+        "musica": "Yapci Trujillo",
+        "letra": "Yapci Trujillo"
       },
       "estrofas": [
         {
@@ -2591,7 +2591,7 @@
         {
           "id": 236,
           "numero": 2,
-          "texto": "¿Me aceptará si vivo hoy en indolencia,\nsi a sus palabras no les presto atención?\nSi como árbol no produzco buenos frutos,\n¿cómo agradezco al Señor su gran amor?\n¿Me aceptará si no visito a sus pequeños \nque duermen hoy en una cama de hospital\ny aquellos que la vida les envió a la cárcel\no que mendigan por un pedazo de pan?\n",
+          "texto": "¿Me aceptará si vivo hoy en indolencia,\nsi a sus palabras no les presto atención?\nSi como árbol no produzco buenos frutos,\n¿cómo agradezco al Señor su gran amor?\n¿Me aceptará si no visito a sus pequeños\nque duermen hoy en una cama de hospital\ny aquellos que la vida les envió a la cárcel\no que mendigan por un pedazo de pan?\n",
           "tiempo": 0
         },
         {
@@ -2610,8 +2610,8 @@
       "compas": null,
       "versiculo": "Job 19:25-27",
       "autores": {
-        "musica": "Julian Guilarte ",
-        "letra": "Julian Guilarte "
+        "musica": "Julian Guilarte",
+        "letra": "Julian Guilarte"
       },
       "estrofas": [
         {
@@ -2648,14 +2648,14 @@
       "compas": null,
       "versiculo": "Job 11:18",
       "autores": {
-        "musica": "Yapci Trujillo ",
-        "letra": "Yapci Trujillo "
+        "musica": "Yapci Trujillo",
+        "letra": "Yapci Trujillo"
       },
       "estrofas": [
         {
           "id": 243,
           "numero": 0,
-          "texto": "Porque es en las pruebas más duras\ndonde Dios nos enseña el poder de su mano\ny nos brinda la paz.\nPorque es en las noches oscuras\ndonde hace brillar la esperanza\ny nos muestra su amor.\nSolo Él puede darnos la calma,\nen las cruentas tormentas que nos da la vida\ny nos hacen llorar.\nEs Jesús el seguro refugio, \nsi acudimos a Él en su amor, no nos rechazará.\nSi acudimos a Él en su amor, no nos rechazará.\n",
+          "texto": "Porque es en las pruebas más duras\ndonde Dios nos enseña el poder de su mano\ny nos brinda la paz.\nPorque es en las noches oscuras\ndonde hace brillar la esperanza\ny nos muestra su amor.\nSolo Él puede darnos la calma,\nen las cruentas tormentas que nos da la vida\ny nos hacen llorar.\nEs Jesús el seguro refugio,\nsi acudimos a Él en su amor, no nos rechazará.\nSi acudimos a Él en su amor, no nos rechazará.\n",
           "tiempo": 0
         },
         {
@@ -2680,14 +2680,14 @@
       "compas": null,
       "versiculo": "Marcos 4:39",
       "autores": {
-        "musica": "Tiziana Agozzino ",
-        "letra": "Tiziana Agozzino "
+        "musica": "Tiziana Agozzino",
+        "letra": "Tiziana Agozzino"
       },
       "estrofas": [
         {
           "id": 245,
           "numero": 1,
-          "texto": " “Venid sobre la barca, venid amigos míos,\nvayamos por el mar, venid conmigo”.\nPero el mar encrespado la tormenta provocó.\nLa barca se movía de aquí para allá.\n",
+          "texto": "“Venid sobre la barca, venid amigos míos,\nvayamos por el mar, venid conmigo”.\nPero el mar encrespado la tormenta provocó.\nLa barca se movía de aquí para allá.\n",
           "tiempo": 0
         },
         {
@@ -2751,7 +2751,7 @@
         {
           "id": 250,
           "numero": 1,
-          "texto": "Esta vida es un viaje\ny caminarás un día a la vez;\nalguno será soleado\ny otro será gris.\nVive el presente muy feliz,\nunido al buen Jesús;\ncada segundo es de gran valor \nno lo derroches más.\n",
+          "texto": "Esta vida es un viaje\ny caminarás un día a la vez;\nalguno será soleado\ny otro será gris.\nVive el presente muy feliz,\nunido al buen Jesús;\ncada segundo es de gran valor\nno lo derroches más.\n",
           "tiempo": 0
         },
         {
@@ -2802,8 +2802,8 @@
       "compas": null,
       "versiculo": "Isaías 41:10",
       "autores": {
-        "musica": "Martín R. Nievas ",
-        "letra": "Martín R. Nievas "
+        "musica": "Martín R. Nievas",
+        "letra": "Martín R. Nievas"
       },
       "estrofas": [
         {
@@ -2841,7 +2841,7 @@
         {
           "id": 258,
           "numero": 1,
-          "texto": "¿Qué será de mi mañana?\n¡Sólo tú, Jesús, lo sabes!\nMi futuro está en tus manos\ny en ti puedo yo confiar.\nCada lágrima y quebranto\npuede lacerarme el alma,\nocultarme tu presencia, \nmas no voy a desmayar.\n",
+          "texto": "¿Qué será de mi mañana?\n¡Sólo tú, Jesús, lo sabes!\nMi futuro está en tus manos\ny en ti puedo yo confiar.\nCada lágrima y quebranto\npuede lacerarme el alma,\nocultarme tu presencia,\nmas no voy a desmayar.\n",
           "tiempo": 0
         },
         {
@@ -2867,13 +2867,13 @@
         {
           "id": 261,
           "numero": 0,
-          "texto": "Te has preguntado alguna vez:\n¿Tendré esperanza? ¿Dónde iré?\n¿Qué debo hacer?\n¡Mira a la cruz, \nÉl te amó y murió por ti!\nÉl te da luz, gracia sublime \nque comprada fue a precio de sangre.\nPor amor, su vida dio por mí,\n¿cómo he de responder?\n",
+          "texto": "Te has preguntado alguna vez:\n¿Tendré esperanza? ¿Dónde iré?\n¿Qué debo hacer?\n¡Mira a la cruz,\nÉl te amó y murió por ti!\nÉl te da luz, gracia sublime\nque comprada fue a precio de sangre.\nPor amor, su vida dio por mí,\n¿cómo he de responder?\n",
           "tiempo": 0
         },
         {
           "id": 262,
           "numero": 1,
-          "texto": "Dame poder para amarte así,\ntu nombre hoy quiero alabar.\nCubierto estoy por tus alas, \nyo de ti me aferraré.\nGuía mis pasos en tu verdad\nhablando a otros de ti; \nlo que soy sea una alabanza para ti.\n",
+          "texto": "Dame poder para amarte así,\ntu nombre hoy quiero alabar.\nCubierto estoy por tus alas,\nyo de ti me aferraré.\nGuía mis pasos en tu verdad\nhablando a otros de ti;\nlo que soy sea una alabanza para ti.\n",
           "tiempo": 0
         },
         {
@@ -2892,8 +2892,8 @@
       "compas": null,
       "versiculo": "Apocalipsis 21:4",
       "autores": {
-        "musica": "Julian Guilarte ",
-        "letra": "Julian Guilarte "
+        "musica": "Julian Guilarte",
+        "letra": "Julian Guilarte"
       },
       "estrofas": [
         {
@@ -2937,7 +2937,7 @@
         {
           "id": 269,
           "numero": 0,
-          "texto": "Una cosa he deseado:\nque esté en la casa de Jehová,\npara poder contemplar \nla hermosura de mi Dios.\nPara poder contemplar\nla hermosura de mi Dios.\n",
+          "texto": "Una cosa he deseado:\nque esté en la casa de Jehová,\npara poder contemplar\nla hermosura de mi Dios.\nPara poder contemplar\nla hermosura de mi Dios.\n",
           "tiempo": 0
         },
         {
@@ -3038,8 +3038,8 @@
       "compas": null,
       "versiculo": "Filipenses 4:13",
       "autores": {
-        "musica": "Yapci Trujillo ",
-        "letra": "Yapci Trujillo "
+        "musica": "Yapci Trujillo",
+        "letra": "Yapci Trujillo"
       },
       "estrofas": [
         {
@@ -3095,7 +3095,7 @@
         {
           "id": 285,
           "numero": 2,
-          "texto": " Fe, es confiar que lo que hiciste en la cruz\nes una prueba de ese inmenso amor\nque sientes tú por mí, buen Salvador.\nFe, es caminar continuamente con Jesús,\nes disfrutar de sus consejos y luz,\naceptar su voluntad y ser feliz.\n",
+          "texto": "Fe, es confiar que lo que hiciste en la cruz\nes una prueba de ese inmenso amor\nque sientes tú por mí, buen Salvador.\nFe, es caminar continuamente con Jesús,\nes disfrutar de sus consejos y luz,\naceptar su voluntad y ser feliz.\n",
           "tiempo": 0
         }
       ]
@@ -3108,8 +3108,8 @@
       "compas": null,
       "versiculo": "Salmo 42:1",
       "autores": {
-        "musica": "Ismael Correa ",
-        "letra": "Ismael Correa "
+        "musica": "Ismael Correa",
+        "letra": "Ismael Correa"
       },
       "estrofas": [
         {
@@ -3121,7 +3121,7 @@
         {
           "id": 286,
           "numero": 1,
-          "texto": "Señor, toma mi mano,\nyo te quiero obedecer.\nRecibe hoy mi corazón \ny mora siempre en él.\nComo el siervo que brama, \nasí clamo por ti.\n",
+          "texto": "Señor, toma mi mano,\nyo te quiero obedecer.\nRecibe hoy mi corazón\ny mora siempre en él.\nComo el siervo que brama,\nasí clamo por ti.\n",
           "tiempo": 0
         },
         {
@@ -3140,14 +3140,14 @@
       "compas": null,
       "versiculo": "1 Pedro 1:18-19",
       "autores": {
-        "musica": "Abimahel Bernal ",
-        "letra": "Abimahel Bernal "
+        "musica": "Abimahel Bernal",
+        "letra": "Abimahel Bernal"
       },
       "estrofas": [
         {
           "id": 290,
           "numero": 0,
-          "texto": "Dependo de ti, Jesús, \naún más que el aire que mantiene la vida.\nSin tu muerte en esa cruz \nsería el esclavo eterno del maligno;\nno habría perdón y el amor\nsería tan sólo un mito, mi Señor,\nno tendría paz ni consuelo el corazón,\nde este siervo contrito.\n",
+          "texto": "Dependo de ti, Jesús,\naún más que el aire que mantiene la vida.\nSin tu muerte en esa cruz\nsería el esclavo eterno del maligno;\nno habría perdón y el amor\nsería tan sólo un mito, mi Señor,\nno tendría paz ni consuelo el corazón,\nde este siervo contrito.\n",
           "tiempo": 0
         },
         {
@@ -3178,8 +3178,8 @@
       "compas": null,
       "versiculo": "Salmo 70:1-5",
       "autores": {
-        "musica": "Abimahel Bernal ",
-        "letra": "Abimahel Bernal "
+        "musica": "Abimahel Bernal",
+        "letra": "Abimahel Bernal"
       },
       "estrofas": [
         {
@@ -3267,7 +3267,7 @@
         {
           "id": 300,
           "numero": 1,
-          "texto": "Mucho tiempo he luchado contra la adversidad,\nsin seguir tu instrucción, olvidando la oración; \nmas hoy te digo:\n",
+          "texto": "Mucho tiempo he luchado contra la adversidad,\nsin seguir tu instrucción, olvidando la oración;\nmas hoy te digo:\n",
           "tiempo": 0
         },
         {
@@ -3305,7 +3305,7 @@
         {
           "id": 305,
           "numero": 2,
-          "texto": "Creo en sus promesas y su amor.\nCreo en su venida y salvación.\nMi Dios es tan grande, la respuesta a todos da;\nal que sincero le busca puede ayudar. \n",
+          "texto": "Creo en sus promesas y su amor.\nCreo en su venida y salvación.\nMi Dios es tan grande, la respuesta a todos da;\nal que sincero le busca puede ayudar.\n",
           "tiempo": 0
         }
       ]
@@ -3318,14 +3318,14 @@
       "compas": null,
       "versiculo": "Salmo 9:13",
       "autores": {
-        "musica": "Deivis Novoa ",
-        "letra": "Deivis Novoa "
+        "musica": "Deivis Novoa",
+        "letra": "Deivis Novoa"
       },
       "estrofas": [
         {
           "id": 309,
           "numero": -1,
-          "texto": "Ya no tardes más, \nya no tardes más,\nno tardes más.\n",
+          "texto": "Ya no tardes más,\nya no tardes más,\nno tardes más.\n",
           "tiempo": 0
         },
         {
@@ -3337,7 +3337,7 @@
         {
           "id": 306,
           "numero": 1,
-          "texto": "Aquí estoy, ya no puedo más,\nnecesito de tu mano para caminar.\nAquí estoy, pidiendo una vez más, \nTú presencia y tu consuelo, para continuar.\n",
+          "texto": "Aquí estoy, ya no puedo más,\nnecesito de tu mano para caminar.\nAquí estoy, pidiendo una vez más,\nTú presencia y tu consuelo, para continuar.\n",
           "tiempo": 0
         },
         {
@@ -3388,8 +3388,8 @@
       "compas": null,
       "versiculo": "Malaquías 4:2",
       "autores": {
-        "musica": "Rubén Correa ",
-        "letra": "Rubén Correa "
+        "musica": "Rubén Correa",
+        "letra": "Rubén Correa"
       },
       "estrofas": [
         {
@@ -3420,8 +3420,8 @@
       "compas": null,
       "versiculo": "Proverbios 8:10",
       "autores": {
-        "musica": "Rubén Correa ",
-        "letra": "Rubén Correa "
+        "musica": "Rubén Correa",
+        "letra": "Rubén Correa"
       },
       "estrofas": [
         {
@@ -3452,8 +3452,8 @@
       "compas": null,
       "versiculo": "Salmo 36:9",
       "autores": {
-        "musica": "Rubén Correa ",
-        "letra": "Rubén Correa "
+        "musica": "Rubén Correa",
+        "letra": "Rubén Correa"
       },
       "estrofas": [
         {
@@ -3510,8 +3510,8 @@
       "compas": null,
       "versiculo": "Juan 6:68",
       "autores": {
-        "musica": "Omar González ",
-        "letra": "Omar González "
+        "musica": "Omar González",
+        "letra": "Omar González"
       },
       "estrofas": [
         {
@@ -3542,8 +3542,8 @@
       "compas": null,
       "versiculo": "Salmo 28:7",
       "autores": {
-        "musica": "Abimahel Bernal ",
-        "letra": "Abimahel Bernal "
+        "musica": "Abimahel Bernal",
+        "letra": "Abimahel Bernal"
       },
       "estrofas": [
         {
@@ -3574,8 +3574,8 @@
       "compas": null,
       "versiculo": "Isaías 51:11",
       "autores": {
-        "musica": "Ismael Correa ",
-        "letra": "Ismael Correa "
+        "musica": "Ismael Correa",
+        "letra": "Ismael Correa"
       },
       "estrofas": [
         {
@@ -3587,13 +3587,13 @@
         {
           "id": 330,
           "numero": 1,
-          "texto": "Gozo hay en el pueblo del Señor,\npues Jesús nos redime con su amor.\nSu pasión me ha librado del dolor, \nen la cruz mis pecados Él llevó.\nPor su gracia nos da la salvación, \nsus caminos me llevan hacia Sión.\nA Jesús para siempre alabaré\ny con gozo este lema entonaré.\n",
+          "texto": "Gozo hay en el pueblo del Señor,\npues Jesús nos redime con su amor.\nSu pasión me ha librado del dolor,\nen la cruz mis pecados Él llevó.\nPor su gracia nos da la salvación,\nsus caminos me llevan hacia Sión.\nA Jesús para siempre alabaré\ny con gozo este lema entonaré.\n",
           "tiempo": 0
         },
         {
           "id": 332,
           "numero": 2,
-          "texto": "Alabad a Jesús supremo Rey,\ngloria sea al Príncipe Emmanuel.\nAdoremos con gozo y con placer,\nanunciemos al mundo su poder.\nDespertaos, sabed que viene ya, \nlas señales nos dicen: “cerca está”.\nEn los cielos se siente conmoción,\nes su pueblo que entona esta canción.\n",
+          "texto": "Alabad a Jesús supremo Rey,\ngloria sea al Príncipe Emmanuel.\nAdoremos con gozo y con placer,\nanunciemos al mundo su poder.\nDespertaos, sabed que viene ya,\nlas señales nos dicen: “cerca está”.\nEn los cielos se siente conmoción,\nes su pueblo que entona esta canción.\n",
           "tiempo": 0
         }
       ]
@@ -3644,8 +3644,8 @@
       "compas": null,
       "versiculo": "Salmo 104:33",
       "autores": {
-        "musica": "Edwin Nataren ",
-        "letra": "Edwin Nataren "
+        "musica": "Edwin Nataren",
+        "letra": "Edwin Nataren"
       },
       "estrofas": [
         {
@@ -3676,8 +3676,8 @@
       "compas": null,
       "versiculo": "Mateo 5:1-12",
       "autores": {
-        "musica": "Deivis Novoa ",
-        "letra": "Deivis Novoa "
+        "musica": "Deivis Novoa",
+        "letra": "Deivis Novoa"
       },
       "estrofas": [
         {
@@ -3740,8 +3740,8 @@
       "compas": null,
       "versiculo": "Cantares 8:6",
       "autores": {
-        "musica": "Julian Guilarte ",
-        "letra": "Julian Guilarte "
+        "musica": "Julian Guilarte",
+        "letra": "Julian Guilarte"
       },
       "estrofas": [
         {
@@ -3778,8 +3778,8 @@
       "compas": null,
       "versiculo": "Josué 24:15",
       "autores": {
-        "musica": "Omar González ",
-        "letra": "Omar González "
+        "musica": "Omar González",
+        "letra": "Omar González"
       },
       "estrofas": [
         {
@@ -3810,20 +3810,20 @@
       "compas": null,
       "versiculo": "Proverbios 3:33",
       "autores": {
-        "musica": "Julian Guilarte ",
-        "letra": "Julian Guilarte "
+        "musica": "Julian Guilarte",
+        "letra": "Julian Guilarte"
       },
       "estrofas": [
         {
           "id": 354,
           "numero": 0,
-          "texto": "Bendice, Señor, este hogar,\nbendice, Señor, este hogar.\nFeliz es la familia donde reina el amor. \n",
+          "texto": "Bendice, Señor, este hogar,\nbendice, Señor, este hogar.\nFeliz es la familia donde reina el amor.\n",
           "tiempo": 0
         },
         {
           "id": 353,
           "numero": 1,
-          "texto": " Feliz aquel hogar donde mora Jesús.\nFeliz es la familia donde reina la paz.\nDo reina el amor, donde hay la comprensión,\nJesús, ven con presteza, bendice este hogar.\n",
+          "texto": "Feliz aquel hogar donde mora Jesús.\nFeliz es la familia donde reina la paz.\nDo reina el amor, donde hay la comprensión,\nJesús, ven con presteza, bendice este hogar.\n",
           "tiempo": 0
         },
         {
@@ -3842,8 +3842,8 @@
       "compas": null,
       "versiculo": "Jeremías 31:1",
       "autores": {
-        "musica": "Deivis Novoa ",
-        "letra": "Deivis Novoa "
+        "musica": "Deivis Novoa",
+        "letra": "Deivis Novoa"
       },
       "estrofas": [
         {
@@ -3868,8 +3868,8 @@
       "compas": null,
       "versiculo": "1 Corintios 13:4",
       "autores": {
-        "musica": "Yorman Carmona ",
-        "letra": "Yorman Carmona "
+        "musica": "Yorman Carmona",
+        "letra": "Yorman Carmona"
       },
       "estrofas": [
         {
@@ -3899,7 +3899,7 @@
         {
           "id": 361,
           "numero": 3,
-          "texto": " Jesús, mi amigo fiel, necesito más de tu amor\nEres mi luz, amigo fiel, necesito más de tu amor.\n",
+          "texto": "Jesús, mi amigo fiel, necesito más de tu amor\nEres mi luz, amigo fiel, necesito más de tu amor.\n",
           "tiempo": 0
         }
       ]
@@ -3919,7 +3919,7 @@
         {
           "id": 364,
           "numero": 0,
-          "texto": "No hay amor si Cristo no está,\nsin Él tú nunca llegarás a amar;\nsin Él tú nunca podrás perdonar \ny es imposible restaurar el hogar. \nDonde hay amor Cristo puede reinar,\ncon Él tú siempre llegarás a amar;\ncon Él tú siempre podrás perdonar\ny es posible restaurar el hogar.\n",
+          "texto": "No hay amor si Cristo no está,\nsin Él tú nunca llegarás a amar;\nsin Él tú nunca podrás perdonar\ny es imposible restaurar el hogar.\nDonde hay amor Cristo puede reinar,\ncon Él tú siempre llegarás a amar;\ncon Él tú siempre podrás perdonar\ny es posible restaurar el hogar.\n",
           "tiempo": 0
         },
         {
@@ -3931,7 +3931,7 @@
         {
           "id": 365,
           "numero": 2,
-          "texto": "Si hay problemas en tu hogar,\nla culpa en otros sólo no está;\nsi reconoces hoy tu fallar,\nmucho en tu hogar va a mejorar.\nSi alguien te quiere provocar,\nes una oportunidad de orar;\nno para discutir ni pelear,\n y así el fuego se apagará.\n",
+          "texto": "Si hay problemas en tu hogar,\nla culpa en otros sólo no está;\nsi reconoces hoy tu fallar,\nmucho en tu hogar va a mejorar.\nSi alguien te quiere provocar,\nes una oportunidad de orar;\nno para discutir ni pelear,\ny así el fuego se apagará.\n",
           "tiempo": 0
         }
       ]
@@ -3963,7 +3963,7 @@
         {
           "id": 368,
           "numero": 2,
-          "texto": "Madre, esposa y obrera, hoy hay tanto por hacer\nuna influencia poderosa tienes tú para ejercer.\nUsa todos tus talentos, tu intelecto es potencial,\npor el bien de nuestro hogar, de la iglesia y sociedad. \n",
+          "texto": "Madre, esposa y obrera, hoy hay tanto por hacer\nuna influencia poderosa tienes tú para ejercer.\nUsa todos tus talentos, tu intelecto es potencial,\npor el bien de nuestro hogar, de la iglesia y sociedad.\n",
           "tiempo": 0
         }
       ]
@@ -3983,7 +3983,7 @@
         {
           "id": 370,
           "numero": 0,
-          "texto": "De un pensamiento, Señor,\nde un corazón también,\nque las familias se unan en tu amor .\nQue a tus pies nos podamos humillar,\ny que tu Espíritu nos venga a transformar.\nDe un pensamiento, Señor,\nde un corazón también,\nque las familias se unan en oración.\nQue a tus pies nos podamos humillar \ny que tu Espíritu nos venga a transformar.\n",
+          "texto": "De un pensamiento, Señor,\nde un corazón también,\nque las familias se unan en tu amor.\nQue a tus pies nos podamos humillar,\ny que tu Espíritu nos venga a transformar.\nDe un pensamiento, Señor,\nde un corazón también,\nque las familias se unan en oración.\nQue a tus pies nos podamos humillar\ny que tu Espíritu nos venga a transformar.\n",
           "tiempo": 0
         },
         {
@@ -4102,8 +4102,8 @@
       "compas": null,
       "versiculo": "Isaías 8:20",
       "autores": {
-        "musica": "Carmen Dolores Pérez ",
-        "letra": "Carmen Dolores Pérez "
+        "musica": "Carmen Dolores Pérez",
+        "letra": "Carmen Dolores Pérez"
       },
       "estrofas": [
         {
@@ -4134,8 +4134,8 @@
       "compas": null,
       "versiculo": "Efesios 3:18,19",
       "autores": {
-        "musica": "Benjamín Sanabria ",
-        "letra": "Benjamín Sanabria "
+        "musica": "Benjamín Sanabria",
+        "letra": "Benjamín Sanabria"
       },
       "estrofas": [
         {
@@ -4192,8 +4192,8 @@
       "compas": null,
       "versiculo": "Mateo 11:28",
       "autores": {
-        "musica": "Abner Vargas ",
-        "letra": "Abner Vargas "
+        "musica": "Abner Vargas",
+        "letra": "Abner Vargas"
       },
       "estrofas": [
         {
@@ -4244,8 +4244,8 @@
       "compas": null,
       "versiculo": "Juan 15:15",
       "autores": {
-        "musica": "Abner Vargas ",
-        "letra": "Abner Vargas "
+        "musica": "Abner Vargas",
+        "letra": "Abner Vargas"
       },
       "estrofas": [
         {
@@ -4276,8 +4276,8 @@
       "compas": null,
       "versiculo": "Salmo 100:4-5",
       "autores": {
-        "musica": "Abimahel Bernal ",
-        "letra": "Abimahel Bernal "
+        "musica": "Abimahel Bernal",
+        "letra": "Abimahel Bernal"
       },
       "estrofas": [
         {
@@ -4321,13 +4321,13 @@
         {
           "id": 401,
           "numero": 0,
-          "texto": "Si quieres, ven y toma del agua de vida;\nDios prometió, saciar tu sed sin medida.\nAcude a Él, verás un gran cambio en tu vida.\nDale tu ser, tu alma será redimida. \n",
+          "texto": "Si quieres, ven y toma del agua de vida;\nDios prometió, saciar tu sed sin medida.\nAcude a Él, verás un gran cambio en tu vida.\nDale tu ser, tu alma será redimida.\n",
           "tiempo": 0
         },
         {
           "id": 402,
           "numero": 1,
-          "texto": " Si pones tu carga sobre Jehová,\nÉl te sostendrá,\npara siempre caído al justo no dejará.\n",
+          "texto": "Si pones tu carga sobre Jehová,\nÉl te sostendrá,\npara siempre caído al justo no dejará.\n",
           "tiempo": 0
         },
         {
@@ -4365,7 +4365,7 @@
         {
           "id": 407,
           "numero": 2,
-          "texto": "Cristo es la esperanza viva en quien puedes confiar.\nEs la mano que te guía en la densa oscuridad.\nÉl conoce nuestra vida, nuestro pobre corazón,\nno dudes en ir a Cristo, Él te ofrece su perdón. \n",
+          "texto": "Cristo es la esperanza viva en quien puedes confiar.\nEs la mano que te guía en la densa oscuridad.\nÉl conoce nuestra vida, nuestro pobre corazón,\nno dudes en ir a Cristo, Él te ofrece su perdón.\n",
           "tiempo": 0
         }
       ]
@@ -4378,26 +4378,26 @@
       "compas": null,
       "versiculo": "1 Corintios 1:18",
       "autores": {
-        "musica": "Omar González ",
-        "letra": "Omar González "
+        "musica": "Omar González",
+        "letra": "Omar González"
       },
       "estrofas": [
         {
           "id": 409,
           "numero": 0,
-          "texto": "No amar a mi Cristo sería locura,\npero no es locura sino devoción, \npor seguir a Cristo hoy me llaman loco,\npor servir a Dios.\n",
+          "texto": "No amar a mi Cristo sería locura,\npero no es locura sino devoción,\npor seguir a Cristo hoy me llaman loco,\npor servir a Dios.\n",
           "tiempo": 0
         },
         {
           "id": 408,
           "numero": 1,
-          "texto": "Amor se escribe con sangre,\ncon sangre se escribe Jesús;\nJesús se escribe con tinta de esencia,\nesencia del mismo Dios.\nMisericordia la escribo con gozo,\ncon gozo medito mirando a la cruz;\ncruz se escribe con gran sufrimiento,\ndebo decir que yo amo a Jesús. \n",
+          "texto": "Amor se escribe con sangre,\ncon sangre se escribe Jesús;\nJesús se escribe con tinta de esencia,\nesencia del mismo Dios.\nMisericordia la escribo con gozo,\ncon gozo medito mirando a la cruz;\ncruz se escribe con gran sufrimiento,\ndebo decir que yo amo a Jesús.\n",
           "tiempo": 0
         },
         {
           "id": 410,
           "numero": 2,
-          "texto": " Con sangre se pagó mi vida,\nmi vida la entrego a mi Dios.\nDios no lo puedo explicar con palabras;\nDios lo resumo en amor.\n",
+          "texto": "Con sangre se pagó mi vida,\nmi vida la entrego a mi Dios.\nDios no lo puedo explicar con palabras;\nDios lo resumo en amor.\n",
           "tiempo": 0
         }
       ]
@@ -4518,8 +4518,8 @@
       "compas": null,
       "versiculo": "Juan 10:14",
       "autores": {
-        "musica": "David León ",
-        "letra": "David León "
+        "musica": "David León",
+        "letra": "David León"
       },
       "estrofas": [
         {
@@ -4582,8 +4582,8 @@
       "compas": null,
       "versiculo": "Romanos 5:8",
       "autores": {
-        "musica": "David León ",
-        "letra": "David León "
+        "musica": "David León",
+        "letra": "David León"
       },
       "estrofas": [
         {
@@ -4646,8 +4646,8 @@
       "compas": null,
       "versiculo": "Juan 3:16",
       "autores": {
-        "musica": "Yapci Trujillo ",
-        "letra": "Yapci Trujillo "
+        "musica": "Yapci Trujillo",
+        "letra": "Yapci Trujillo"
       },
       "estrofas": [
         {
@@ -4672,8 +4672,8 @@
       "compas": null,
       "versiculo": "Hebreos 9:24",
       "autores": {
-        "musica": "Edwin Nataren ",
-        "letra": "Carmen Dolores Pérez "
+        "musica": "Edwin Nataren",
+        "letra": "Carmen Dolores Pérez"
       },
       "estrofas": [
         {
@@ -4723,7 +4723,7 @@
         {
           "id": 441,
           "numero": 2,
-          "texto": "Insondable amor demostró Cristo al morir:\nsiendo Dios fue humillado y me salvó a mí.\nSólo queda de mí, mi armadura tomar,\npredicar su Palabra, vivir en Santidad. \n\nÉl te da salvación.\n",
+          "texto": "Insondable amor demostró Cristo al morir:\nsiendo Dios fue humillado y me salvó a mí.\nSólo queda de mí, mi armadura tomar,\npredicar su Palabra, vivir en Santidad.\n\nÉl te da salvación.\n",
           "tiempo": 0
         }
       ]
@@ -4780,8 +4780,8 @@
       "compas": null,
       "versiculo": "Hebreos 12:2",
       "autores": {
-        "musica": "Carmen Dolores Pérez ",
-        "letra": "Carmen Dolores Pérez "
+        "musica": "Carmen Dolores Pérez",
+        "letra": "Carmen Dolores Pérez"
       },
       "estrofas": [
         {
@@ -4812,8 +4812,8 @@
       "compas": null,
       "versiculo": "Génesis 3:1-7",
       "autores": {
-        "musica": "Tiziana Agozzino ",
-        "letra": "Tiziana Agozzino "
+        "musica": "Tiziana Agozzino",
+        "letra": "Tiziana Agozzino"
       },
       "estrofas": [
         {
@@ -4844,8 +4844,8 @@
       "compas": null,
       "versiculo": "Filipenses 2:6",
       "autores": {
-        "musica": "Carmen Dolores Pérez ",
-        "letra": "Carmen Dolores Pérez "
+        "musica": "Carmen Dolores Pérez",
+        "letra": "Carmen Dolores Pérez"
       },
       "estrofas": [
         {
@@ -4866,7 +4866,7 @@
       "id": 154,
       "numero": 154,
       "titulo": "Canta ¡Aleluya!",
-      "tono": "La ",
+      "tono": "La",
       "compas": null,
       "versiculo": "Lucas 2:10",
       "autores": {
@@ -4934,8 +4934,8 @@
       "compas": null,
       "versiculo": "Juan 13:15",
       "autores": {
-        "musica": "Ismael Correa ",
-        "letra": "Ismael Correa "
+        "musica": "Ismael Correa",
+        "letra": "Ismael Correa"
       },
       "estrofas": [
         {
@@ -5011,7 +5011,7 @@
         {
           "id": 469,
           "numero": 0,
-          "texto": "Con mi Jesús valiente soy,\ncon mi Jesús soy vencedor,\nno hay problema \nque no tenga en Él la solución.\nCon mi Jesús valiente soy,\ncon mi Jesús soy vencedor,\nno hay problema \nque no tenga en Él la solución,\nla solución.\n",
+          "texto": "Con mi Jesús valiente soy,\ncon mi Jesús soy vencedor,\nno hay problema\nque no tenga en Él la solución.\nCon mi Jesús valiente soy,\ncon mi Jesús soy vencedor,\nno hay problema\nque no tenga en Él la solución,\nla solución.\n",
           "tiempo": 0
         },
         {
@@ -5087,7 +5087,7 @@
         {
           "id": 476,
           "numero": 2,
-          "texto": " Rosa en la alegría, espina en el dolor,\nes indispensable en tu formación.\nRosa en tu promesa, espina en el error\nambos son motivos de meditación.\n\n¡Amén!\n",
+          "texto": "Rosa en la alegría, espina en el dolor,\nes indispensable en tu formación.\nRosa en tu promesa, espina en el error\nambos son motivos de meditación.\n\n¡Amén!\n",
           "tiempo": 0
         }
       ]
@@ -5096,7 +5096,7 @@
       "id": 161,
       "numero": 161,
       "titulo": "Perseverantes",
-      "tono": "La ",
+      "tono": "La",
       "compas": null,
       "versiculo": "Mateo 24:13",
       "autores": {
@@ -5113,7 +5113,7 @@
         {
           "id": 477,
           "numero": 1,
-          "texto": "Jóvenes errantes, \nque un propósito encontramos,\nDe Jesús sentimos el llamado:\n“Ven, hijo, te estoy esperando”.\nMuchas veces nos caemos,\na veces nos perdemos,\nel desánimo nos alcanza, pero el temor se va.\n",
+          "texto": "Jóvenes errantes,\nque un propósito encontramos,\nDe Jesús sentimos el llamado:\n“Ven, hijo, te estoy esperando”.\nMuchas veces nos caemos,\na veces nos perdemos,\nel desánimo nos alcanza, pero el temor se va.\n",
           "tiempo": 0
         },
         {
@@ -5132,8 +5132,8 @@
       "compas": null,
       "versiculo": "Hebreos 11:13",
       "autores": {
-        "musica": "Yapci Trujillo ",
-        "letra": "Yapci Trujillo "
+        "musica": "Yapci Trujillo",
+        "letra": "Yapci Trujillo"
       },
       "estrofas": [
         {
@@ -5145,7 +5145,7 @@
         {
           "id": 480,
           "numero": 1,
-          "texto": "Si partiste un día lejos de tu hogar \ndejando todo atrás surcando tierra y mar;\nla distancia nunca logrará borrar \nlos momentos del ayer y el recuerdo del hogar.\nInjusticias nos obligan a buscar vida mejor,\nun lugar en el que reine la paz y el amor.\n",
+          "texto": "Si partiste un día lejos de tu hogar\ndejando todo atrás surcando tierra y mar;\nla distancia nunca logrará borrar\nlos momentos del ayer y el recuerdo del hogar.\nInjusticias nos obligan a buscar vida mejor,\nun lugar en el que reine la paz y el amor.\n",
           "tiempo": 0
         },
         {
@@ -5157,7 +5157,7 @@
         {
           "id": 483,
           "numero": 3,
-          "texto": "Este mundo hoy desiguala la raza, la nación,\npero a los ojos del Padre somos todos su creación. \n",
+          "texto": "Este mundo hoy desiguala la raza, la nación,\npero a los ojos del Padre somos todos su creación.\n",
           "tiempo": 0
         }
       ]
@@ -5170,8 +5170,8 @@
       "compas": null,
       "versiculo": "Mateo 25:40",
       "autores": {
-        "musica": "Ismael Correa ",
-        "letra": "Ismael Correa "
+        "musica": "Ismael Correa",
+        "letra": "Ismael Correa"
       },
       "estrofas": [
         {
@@ -5196,8 +5196,8 @@
       "compas": null,
       "versiculo": "2 Corintios 4:6",
       "autores": {
-        "musica": "Ismael Correa ",
-        "letra": "Ismael Correa "
+        "musica": "Ismael Correa",
+        "letra": "Ismael Correa"
       },
       "estrofas": [
         {
@@ -5292,8 +5292,8 @@
       "compas": null,
       "versiculo": "Hechos 3:19",
       "autores": {
-        "musica": "Martín R. Nievas ",
-        "letra": "Martín R. Nievas "
+        "musica": "Martín R. Nievas",
+        "letra": "Martín R. Nievas"
       },
       "estrofas": [
         {
@@ -5305,7 +5305,7 @@
         {
           "id": 497,
           "numero": 2,
-          "texto": " Arrepiéntete, ¡oh pecador!\nsólo en Cristo hay libertad.\n¡Alabanza sea sólo a Él!\nLa victoria encontrarás.\n",
+          "texto": "Arrepiéntete, ¡oh pecador!\nsólo en Cristo hay libertad.\n¡Alabanza sea sólo a Él!\nLa victoria encontrarás.\n",
           "tiempo": 0
         },
         {
@@ -5376,8 +5376,8 @@
       "compas": null,
       "versiculo": "Sofonías 3:12-13",
       "autores": {
-        "musica": "Edwin Nataren ",
-        "letra": "Edwin Nataren "
+        "musica": "Edwin Nataren",
+        "letra": "Edwin Nataren"
       },
       "estrofas": [
         {
@@ -5466,8 +5466,8 @@
       "compas": null,
       "versiculo": "Salmo 119:126",
       "autores": {
-        "musica": "Ismael Correa ",
-        "letra": "Ismael Correa "
+        "musica": "Ismael Correa",
+        "letra": "Ismael Correa"
       },
       "estrofas": [
         {
@@ -5561,7 +5561,7 @@
         {
           "id": 521,
           "numero": 3,
-          "texto": "Al llegar la hora del pago recibir,\na todos dio por igual.\nMas algunos murmuraron por el pago que él les dio, \ny el padre de familia así les contestó:\n",
+          "texto": "Al llegar la hora del pago recibir,\na todos dio por igual.\nMas algunos murmuraron por el pago que él les dio,\ny el padre de familia así les contestó:\n",
           "tiempo": 0
         },
         {
@@ -5586,8 +5586,8 @@
       "compas": null,
       "versiculo": "Apocalipsis 14:12",
       "autores": {
-        "musica": "Ismael Correa ",
-        "letra": "Ismael Correa "
+        "musica": "Ismael Correa",
+        "letra": "Ismael Correa"
       },
       "estrofas": [
         {
@@ -5688,8 +5688,8 @@
       "compas": null,
       "versiculo": "1 Corintios 13:7",
       "autores": {
-        "musica": "Yapci Trujillo ",
-        "letra": "Yapci Trujillo "
+        "musica": "Yapci Trujillo",
+        "letra": "Yapci Trujillo"
       },
       "estrofas": [
         {
@@ -5759,7 +5759,7 @@
         {
           "id": 540,
           "numero": 0,
-          "texto": "El amor es sufrido\ny en su benignidad\nno halla lugar el egoísmo.\nEl amor nunca odia,\npaciente al caminar,\nno piensa el mal,\ntodo lo espera.\t\nSi este amor vive en ti\nsiempre será primavera.\n",
+          "texto": "El amor es sufrido\ny en su benignidad\nno halla lugar el egoísmo.\nEl amor nunca odia,\npaciente al caminar,\nno piensa el mal,\ntodo lo espera.\nSi este amor vive en ti\nsiempre será primavera.\n",
           "tiempo": 0
         },
         {
@@ -5771,7 +5771,7 @@
         {
           "id": 541,
           "numero": 2,
-          "texto": "El amor no se rinde jamás,\nno da la espalda,\naunque toque a su puerta el dolor,\nnunca sucumbe;\nporque está arraigado en la fe\ny en la ternura, \nes sempiterno y no, y no, y no\nuna simple aventura.\n",
+          "texto": "El amor no se rinde jamás,\nno da la espalda,\naunque toque a su puerta el dolor,\nnunca sucumbe;\nporque está arraigado en la fe\ny en la ternura,\nes sempiterno y no, y no, y no\nuna simple aventura.\n",
           "tiempo": 0
         }
       ]
@@ -5784,8 +5784,8 @@
       "compas": null,
       "versiculo": "1 Reyes 18:25-39",
       "autores": {
-        "musica": "Yapci Trujillo ",
-        "letra": "Yapci Trujillo "
+        "musica": "Yapci Trujillo",
+        "letra": "Yapci Trujillo"
       },
       "estrofas": [
         {
@@ -5797,7 +5797,7 @@
         {
           "id": 542,
           "numero": 1,
-          "texto": "Venimos a adorarte, mi Señor,\ncon corazones llenos de loor.\nHoy tus hijos reunidos, \nen muestra de humillación,\nimploramos tu presencia de amor.\n\nLa gloria del Señor está aquí,\nnos llena y nos guía hasta el fin.\nY la luz de su palabra ilumina nuestro ser;\njunto a Dios ya no hay nada que temer.\n",
+          "texto": "Venimos a adorarte, mi Señor,\ncon corazones llenos de loor.\nHoy tus hijos reunidos,\nen muestra de humillación,\nimploramos tu presencia de amor.\n\nLa gloria del Señor está aquí,\nnos llena y nos guía hasta el fin.\nY la luz de su palabra ilumina nuestro ser;\njunto a Dios ya no hay nada que temer.\n",
           "tiempo": 0
         }
       ]
@@ -5810,20 +5810,20 @@
       "compas": null,
       "versiculo": "Colosenses 4:2",
       "autores": {
-        "musica": "Deivis Novoa ",
-        "letra": "Deivis Novoa "
+        "musica": "Deivis Novoa",
+        "letra": "Deivis Novoa"
       },
       "estrofas": [
         {
           "id": 547,
           "numero": -1,
-          "texto": "Agradécele a quien por ti su vida dio: \nsu nombre es Jesús. \n¡Gracias, gracias, Señor, \npor lo que me das sin merecerlo! \n¡Gracias, gracias te doy, \nrestaurada hoy mi vida, nuevo soy, nuevo soy!\nEn tu cuarto y en secreto, háblale al Señor.\n",
+          "texto": "Agradécele a quien por ti su vida dio:\nsu nombre es Jesús.\n¡Gracias, gracias, Señor,\npor lo que me das sin merecerlo!\n¡Gracias, gracias te doy,\nrestaurada hoy mi vida, nuevo soy, nuevo soy!\nEn tu cuarto y en secreto, háblale al Señor.\n",
           "tiempo": 0
         },
         {
           "id": 545,
           "numero": 0,
-          "texto": "Señor, quita mis pecados hoy\nlimpia hoy mi corazón,\nhaz en mi tu voluntad.\nY así, solo así podré vivir, \njunto a ti podré gozar\nde la patria celestial. \n",
+          "texto": "Señor, quita mis pecados hoy\nlimpia hoy mi corazón,\nhaz en mi tu voluntad.\nY así, solo así podré vivir,\njunto a ti podré gozar\nde la patria celestial.\n",
           "tiempo": 0
         },
         {
@@ -5848,8 +5848,8 @@
       "compas": null,
       "versiculo": "1 Tesalonicenses 5:17",
       "autores": {
-        "musica": "David León ",
-        "letra": "David León "
+        "musica": "David León",
+        "letra": "David León"
       },
       "estrofas": [
         {
@@ -5887,7 +5887,7 @@
         {
           "id": 549,
           "numero": 1,
-          "texto": "He orado por ti que encuentres refugio,\nun abrazo seguro de día y de noche;\nhe pedido que tú sepas cómo luchar,\ncómo hacerte valer sin tener que pelear. \nHe orado por ti [y aun no te conocía] \nque tú tengas temor mas también valentía,\nque tú sepas hablar en el tiempo correcto\ny también respetar cuando toque callar,\nhe orado por ti.\n",
+          "texto": "He orado por ti que encuentres refugio,\nun abrazo seguro de día y de noche;\nhe pedido que tú sepas cómo luchar,\ncómo hacerte valer sin tener que pelear.\nHe orado por ti [y aun no te conocía]\nque tú tengas temor mas también valentía,\nque tú sepas hablar en el tiempo correcto\ny también respetar cuando toque callar,\nhe orado por ti.\n",
           "tiempo": 0
         },
         {
@@ -5938,8 +5938,8 @@
       "compas": null,
       "versiculo": "Isaías 11:6",
       "autores": {
-        "musica": "Yapci Trujillo ",
-        "letra": "Yapci Trujillo "
+        "musica": "Yapci Trujillo",
+        "letra": "Yapci Trujillo"
       },
       "estrofas": [
         {
@@ -5977,7 +5977,7 @@
         {
           "id": 559,
           "numero": 0,
-          "texto": "¡Cuánto anhelo la gloria\nque en el cielo hallaré!\n¡Conseguiré la victoria\ny a Cristo yo alabaré, \ny a Cristo yo alabaré!\n",
+          "texto": "¡Cuánto anhelo la gloria\nque en el cielo hallaré!\n¡Conseguiré la victoria\ny a Cristo yo alabaré,\ny a Cristo yo alabaré!\n",
           "tiempo": 0
         },
         {
@@ -6001,7 +6001,7 @@
         {
           "id": 562,
           "numero": 4,
-          "texto": " Acabarán los llantos,\nsufrimiento no habrá;\ndelicias miles tendremos\nen la nueva ciudad.\n",
+          "texto": "Acabarán los llantos,\nsufrimiento no habrá;\ndelicias miles tendremos\nen la nueva ciudad.\n",
           "tiempo": 0
         },
         {
@@ -6097,7 +6097,7 @@
         {
           "id": 570,
           "numero": 101,
-          "texto": "Yo quiero ir, a ti Jesús,\ny a tu lado por siempre vivir. \nYo quiero ir, ¿qué puedo hacer\na fin de estar a tu lado, Señor?\n",
+          "texto": "Yo quiero ir, a ti Jesús,\ny a tu lado por siempre vivir.\nYo quiero ir, ¿qué puedo hacer\na fin de estar a tu lado, Señor?\n",
           "tiempo": 0
         },
         {
@@ -6143,7 +6143,7 @@
     {
       "id": 193,
       "numero": 193,
-      "titulo": "La santa Jerusalén ",
+      "titulo": "La santa Jerusalén",
       "tono": "La",
       "compas": null,
       "versiculo": "Apocalipsis 21:2",
@@ -6155,7 +6155,7 @@
         {
           "id": 577,
           "numero": 0,
-          "texto": "En la santa Jerusalén, \nEn la santa Jerusalén.\nEn la santa Jerusalén,\ncon Jesús voy a morar.\n",
+          "texto": "En la santa Jerusalén,\nEn la santa Jerusalén.\nEn la santa Jerusalén,\ncon Jesús voy a morar.\n",
           "tiempo": 0
         },
         {
@@ -6186,8 +6186,8 @@
       "compas": null,
       "versiculo": "1 Corintios 2:9",
       "autores": {
-        "musica": "Rubén Correa ",
-        "letra": "Rubén Correa "
+        "musica": "Rubén Correa",
+        "letra": "Rubén Correa"
       },
       "estrofas": [
         {
@@ -6199,7 +6199,7 @@
         {
           "id": 581,
           "numero": 2,
-          "texto": "En esa Santa ciudad las calles de oro son, \nen ella templo no hay, su templo es el Señor.\nMuy grande es su resplandor, brilla más que el sol\ny la gloria de Dios le da su fulgor.\nY esta es la herencia que Dios va a entregar \na aquel que venza con su ayuda y viva en santidad.\nY tú, mi hermano, no te detengas \nporque con sus brazos fuertes y abiertos Él te espera.\nY tú, mi hermano, no te detengas, no, no, no, \n porque con sus brazos fuertes y abiertos Él te espera.\n",
+          "texto": "En esa Santa ciudad las calles de oro son,\nen ella templo no hay, su templo es el Señor.\nMuy grande es su resplandor, brilla más que el sol\ny la gloria de Dios le da su fulgor.\nY esta es la herencia que Dios va a entregar\na aquel que venza con su ayuda y viva en santidad.\nY tú, mi hermano, no te detengas\nporque con sus brazos fuertes y abiertos Él te espera.\nY tú, mi hermano, no te detengas, no, no, no,\nporque con sus brazos fuertes y abiertos Él te espera.\n",
           "tiempo": 0
         }
       ]
@@ -6282,8 +6282,8 @@
       "compas": null,
       "versiculo": "Salmo 111:4",
       "autores": {
-        "musica": "Julian Guilarte ",
-        "letra": "Julian Guilarte "
+        "musica": "Julian Guilarte",
+        "letra": "Julian Guilarte"
       },
       "estrofas": [
         {
@@ -6315,7 +6315,7 @@
     {
       "id": 198,
       "numero": 198,
-      "titulo": "El día especial ",
+      "titulo": "El día especial",
       "tono": "Do",
       "compas": null,
       "versiculo": "Isaías 66:23",
@@ -6352,8 +6352,8 @@
       "compas": null,
       "versiculo": "Isaías 40:26",
       "autores": {
-        "musica": "Julian Guilarte ",
-        "letra": "Julian Guilarte "
+        "musica": "Julian Guilarte",
+        "letra": "Julian Guilarte"
       },
       "estrofas": [
         {
@@ -6473,13 +6473,13 @@
         {
           "id": 607,
           "numero": 1,
-          "texto": "Jesús preguntó si era lícito sanar,\nsi era lícito salvar la vida en sábado.\nJesús preguntó si era licito enseñar,\nhacer el bien o el mal en día sábado.\nDe frente callaban, \ny a su espalda le tildaban de traidor,\ny enfurecidos, maquinaban la caída del Señor.\nSe negaban a creer en Jesús como el Hijo de Dios;\nen el mismo que en seis días \ntodo creó y al séptimo reposó.\n",
+          "texto": "Jesús preguntó si era lícito sanar,\nsi era lícito salvar la vida en sábado.\nJesús preguntó si era licito enseñar,\nhacer el bien o el mal en día sábado.\nDe frente callaban,\ny a su espalda le tildaban de traidor,\ny enfurecidos, maquinaban la caída del Señor.\nSe negaban a creer en Jesús como el Hijo de Dios;\nen el mismo que en seis días\ntodo creó y al séptimo reposó.\n",
           "tiempo": 0
         },
         {
           "id": 609,
           "numero": 2,
-          "texto": "Es una señal entre el gran Creador\ny su verdadero adorador.\nEl tiempo pasó, su ley no quebrantó,\nsu gran institución sigue vigente.\nDe frente callaban,\ny a su espalda le tildaban de traidor,\ny enfurecidos, maquinaban la caída del Señor.\nSe negaban a creer en Jesús como el Hijo de Dios;\nen el mismo que en seis días \ntodo creó y al séptimo reposó.\n",
+          "texto": "Es una señal entre el gran Creador\ny su verdadero adorador.\nEl tiempo pasó, su ley no quebrantó,\nsu gran institución sigue vigente.\nDe frente callaban,\ny a su espalda le tildaban de traidor,\ny enfurecidos, maquinaban la caída del Señor.\nSe negaban a creer en Jesús como el Hijo de Dios;\nen el mismo que en seis días\ntodo creó y al séptimo reposó.\n",
           "tiempo": 0
         }
       ]
@@ -6524,8 +6524,8 @@
       "compas": null,
       "versiculo": "3 Juan 2",
       "autores": {
-        "musica": "Ismael Correa ",
-        "letra": "Ismael Correa "
+        "musica": "Ismael Correa",
+        "letra": "Ismael Correa"
       },
       "estrofas": [
         {
@@ -6550,8 +6550,8 @@
       "compas": null,
       "versiculo": "Salmo 109:26",
       "autores": {
-        "musica": "Martín R. Nievas ",
-        "letra": "Martín R. Nievas "
+        "musica": "Martín R. Nievas",
+        "letra": "Martín R. Nievas"
       },
       "estrofas": [
         {
@@ -6570,8 +6570,8 @@
       "compas": null,
       "versiculo": "Marcos 2:17",
       "autores": {
-        "musica": "Yapci Trujillo ",
-        "letra": "Yapci Trujillo "
+        "musica": "Yapci Trujillo",
+        "letra": "Yapci Trujillo"
       },
       "estrofas": [
         {
@@ -6609,13 +6609,13 @@
         {
           "id": 619,
           "numero": 1,
-          "texto": "Cristo, algo nuevo ha nacido,\ny en mi alma ha florecido\ny ha brotado para ti.\nRiega, jardinero de mi vida,\nla razón de mi existencia,\nque no se muera jamás.\nTú que has dado a los gorriones\nsu canción y mil rumbos a sus alas,\nque de mí, la fragancia \nde tu amor, nunca se vaya.\n",
+          "texto": "Cristo, algo nuevo ha nacido,\ny en mi alma ha florecido\ny ha brotado para ti.\nRiega, jardinero de mi vida,\nla razón de mi existencia,\nque no se muera jamás.\nTú que has dado a los gorriones\nsu canción y mil rumbos a sus alas,\nque de mí, la fragancia\nde tu amor, nunca se vaya.\n",
           "tiempo": 0
         },
         {
           "id": 620,
           "numero": 2,
-          "texto": "Tal vez, algún hombre oiga mi canto,\nse sienta conmigo alegre\ny quiera ser de tu jardín.\nQuiero descansar en ti mis penas,\nllantos y tribulaciones,\npara lograr así tu paz.\nCoronaste mi esperanza de valor,\ndiste fuego a mis palabras,\ny con voz de estar alegre \nme dijiste: ¡Ama!\n",
+          "texto": "Tal vez, algún hombre oiga mi canto,\nse sienta conmigo alegre\ny quiera ser de tu jardín.\nQuiero descansar en ti mis penas,\nllantos y tribulaciones,\npara lograr así tu paz.\nCoronaste mi esperanza de valor,\ndiste fuego a mis palabras,\ny con voz de estar alegre\nme dijiste: ¡Ama!\n",
           "tiempo": 0
         },
         {
@@ -6678,8 +6678,8 @@
       "compas": null,
       "versiculo": "Salmo 42:5",
       "autores": {
-        "musica": "Martín R. Nievas ",
-        "letra": "Martín R. Nievas "
+        "musica": "Martín R. Nievas",
+        "letra": "Martín R. Nievas"
       },
       "estrofas": [
         {
@@ -6703,7 +6703,7 @@
         {
           "id": 631,
           "numero": 4,
-          "texto": "Tú eres la respuesta a mi plegaria, \nla única y perfecta solución.\nMe das tranquilidad en la tormenta,\nme amas con tan infinito amor.\n",
+          "texto": "Tú eres la respuesta a mi plegaria,\nla única y perfecta solución.\nMe das tranquilidad en la tormenta,\nme amas con tan infinito amor.\n",
           "tiempo": 0
         },
         {
@@ -6747,7 +6747,7 @@
         {
           "id": 635,
           "numero": 2,
-          "texto": "¿Por qué rechazar la oferta\nque el Salvador te ofrece?\nMejor entra por la puerta \nantes que tu juicio empiece.\nNo comprendo por qué tantos\nno quieren entrar en gloria,\ndonde sufrimiento y llantos\nno vendrán más a memoria.\n",
+          "texto": "¿Por qué rechazar la oferta\nque el Salvador te ofrece?\nMejor entra por la puerta\nantes que tu juicio empiece.\nNo comprendo por qué tantos\nno quieren entrar en gloria,\ndonde sufrimiento y llantos\nno vendrán más a memoria.\n",
           "tiempo": 0
         },
         {
@@ -6791,7 +6791,7 @@
         {
           "id": 639,
           "numero": 2,
-          "texto": "Toma mi vida, en tus brazos quiero estar;\ny así cumplir tu obra en mí, Señor. \nSi las pruebas causan dudas, sé que no me dejarás,\nenséñame cada día a cumplir tu voluntad.\n",
+          "texto": "Toma mi vida, en tus brazos quiero estar;\ny así cumplir tu obra en mí, Señor.\nSi las pruebas causan dudas, sé que no me dejarás,\nenséñame cada día a cumplir tu voluntad.\n",
           "tiempo": 0
         }
       ]
@@ -6842,8 +6842,8 @@
       "compas": null,
       "versiculo": "Efesios 2:8",
       "autores": {
-        "musica": "Edison Papamija ",
-        "letra": "Edison Papamija "
+        "musica": "Edison Papamija",
+        "letra": "Edison Papamija"
       },
       "estrofas": [
         {
@@ -6919,13 +6919,13 @@
         {
           "id": 652,
           "numero": 1,
-          "texto": "No temáis, manada pequeña,\nno temáis, manada pequeña;\nporque al Padre le ha placido \ndarnos el reino de su amor.\nPorque al Padre le ha placido \ndarnos el reino de su amor.\nEsperad al que viene pronto,\nesperad al que viene pronto;\na suprimir nuestras aflicciones,\nnuestros quebrantos y dolor.\n",
+          "texto": "No temáis, manada pequeña,\nno temáis, manada pequeña;\nporque al Padre le ha placido\ndarnos el reino de su amor.\nPorque al Padre le ha placido\ndarnos el reino de su amor.\nEsperad al que viene pronto,\nesperad al que viene pronto;\na suprimir nuestras aflicciones,\nnuestros quebrantos y dolor.\n",
           "tiempo": 0
         },
         {
           "id": 654,
           "numero": 2,
-          "texto": "Contemplar un día tu rostro,\ncontemplar un día tu rostro;\nserá inefable, maravilloso, \nvivir contigo, Redentor.\nSerá inefable, maravilloso, \nvivir contigo, Redentor.\nCantarán mis labios tu gloria,\ncantarán mis labios tu gloria;\nalabaré tu misericordia,\n¡regresa pronto, Salvador!\n",
+          "texto": "Contemplar un día tu rostro,\ncontemplar un día tu rostro;\nserá inefable, maravilloso,\nvivir contigo, Redentor.\nSerá inefable, maravilloso,\nvivir contigo, Redentor.\nCantarán mis labios tu gloria,\ncantarán mis labios tu gloria;\nalabaré tu misericordia,\n¡regresa pronto, Salvador!\n",
           "tiempo": 0
         },
         {
@@ -6950,8 +6950,8 @@
       "compas": null,
       "versiculo": "Apocalipsis 22:20",
       "autores": {
-        "musica": "Tiziana Agozzino ",
-        "letra": "Tiziana Agozzino "
+        "musica": "Tiziana Agozzino",
+        "letra": "Tiziana Agozzino"
       },
       "estrofas": [
         {
@@ -6982,8 +6982,8 @@
       "compas": null,
       "versiculo": "Apocalipsis 14:3",
       "autores": {
-        "musica": "Ismael Correa ",
-        "letra": "Ismael Correa "
+        "musica": "Ismael Correa",
+        "letra": "Ismael Correa"
       },
       "estrofas": [
         {
@@ -7026,8 +7026,8 @@
       "compas": null,
       "versiculo": "Apocalipsis 22:12",
       "autores": {
-        "musica": "Rubén Correa ",
-        "letra": "Rubén Correa "
+        "musica": "Rubén Correa",
+        "letra": "Rubén Correa"
       },
       "estrofas": [
         {
@@ -7039,13 +7039,13 @@
         {
           "id": 664,
           "numero": 1,
-          "texto": "Lejos, se fue muy lejos,\nmas yo sé que mi Señor pronto volverá.\nLejos, se fue muy lejos, \nmas yo sé que mi Señor pronto volverá.\n",
+          "texto": "Lejos, se fue muy lejos,\nmas yo sé que mi Señor pronto volverá.\nLejos, se fue muy lejos,\nmas yo sé que mi Señor pronto volverá.\n",
           "tiempo": 0
         },
         {
           "id": 666,
           "numero": 2,
-          "texto": "Somos sus seguidores\ny a la nueva Jerusalén nos llevará,\ndonde viviremos juntos \nen completa paz y amor por la eternidad.\n",
+          "texto": "Somos sus seguidores\ny a la nueva Jerusalén nos llevará,\ndonde viviremos juntos\nen completa paz y amor por la eternidad.\n",
           "tiempo": 0
         }
       ]
@@ -7071,7 +7071,7 @@
         {
           "id": 669,
           "numero": 2,
-          "texto": " Te pido en esta hora\nque me infundas valor,\nla fe que alienta y da quietud\ny me hagas vencedor.\n",
+          "texto": "Te pido en esta hora\nque me infundas valor,\nla fe que alienta y da quietud\ny me hagas vencedor.\n",
           "tiempo": 0
         },
         {
@@ -7096,8 +7096,8 @@
       "compas": null,
       "versiculo": "1 Corintios 15:52",
       "autores": {
-        "musica": "Ismael Correa ",
-        "letra": "Ismael Correa "
+        "musica": "Ismael Correa",
+        "letra": "Ismael Correa"
       },
       "estrofas": [
         {
@@ -7115,7 +7115,7 @@
         {
           "id": 673,
           "numero": 2,
-          "texto": "Bienaventurado es quien descansa en el Señor,\nsu esperanza nunca se defraudará.\nSi el Señor lo prometió, Él mismo lo cumplirá:\nla liberación muy pronto llegará.\nLos amigos que se ven, reina la felicidad\ny en un sólo pestañar son transformados. \nYa no existe más dolor, ya no hay por qué llorar\nha llegado Jesucristo a liberar.\n",
+          "texto": "Bienaventurado es quien descansa en el Señor,\nsu esperanza nunca se defraudará.\nSi el Señor lo prometió, Él mismo lo cumplirá:\nla liberación muy pronto llegará.\nLos amigos que se ven, reina la felicidad\ny en un sólo pestañar son transformados.\nYa no existe más dolor, ya no hay por qué llorar\nha llegado Jesucristo a liberar.\n",
           "tiempo": 0
         }
       ]
@@ -7198,8 +7198,8 @@
       "compas": null,
       "versiculo": "Apocalipsis 22:12",
       "autores": {
-        "musica": "Martín R. Nievas ",
-        "letra": "Martín R. Nievas "
+        "musica": "Martín R. Nievas",
+        "letra": "Martín R. Nievas"
       },
       "estrofas": [
         {
@@ -7249,13 +7249,13 @@
         {
           "id": 686,
           "numero": 3,
-          "texto": "Y en esta tierra quedará \nel maligno tentador,\npor mil años estará\nsin poder y sin valor.\nNo tendrá a quién engañar,\natado en oscuridad,\nesperando el final\nde su triste condición.\n",
+          "texto": "Y en esta tierra quedará\nel maligno tentador,\npor mil años estará\nsin poder y sin valor.\nNo tendrá a quién engañar,\natado en oscuridad,\nesperando el final\nde su triste condición.\n",
           "tiempo": 0
         },
         {
           "id": 687,
           "numero": 4,
-          "texto": "Y por mil años estarán\nen el cielo con Jesús \nlos salvados por su amor, \ndisfrutando en Sión.\nNo habrá llanto ni dolor,\ntodo será comunión.\n¡Oh, yo quiero estar allá,\nen el cielo con mi Dios!\n",
+          "texto": "Y por mil años estarán\nen el cielo con Jesús\nlos salvados por su amor,\ndisfrutando en Sión.\nNo habrá llanto ni dolor,\ntodo será comunión.\n¡Oh, yo quiero estar allá,\nen el cielo con mi Dios!\n",
           "tiempo": 0
         }
       ]
@@ -7301,13 +7301,13 @@
     {
       "id": 226,
       "numero": 226,
-      "titulo": "Como un ladrón en la noche ",
+      "titulo": "Como un ladrón en la noche",
       "tono": "Do",
       "compas": null,
       "versiculo": "Apocalipsis 16:15",
       "autores": {
-        "musica": "Yapci Trujillo ",
-        "letra": "Yapci Trujillo "
+        "musica": "Yapci Trujillo",
+        "letra": "Yapci Trujillo"
       },
       "estrofas": [
         {
@@ -7366,7 +7366,7 @@
       "id": 228,
       "numero": 228,
       "titulo": "El volverá",
-      "tono": "La ",
+      "tono": "La",
       "compas": null,
       "versiculo": "Apocalipsis 1:7",
       "autores": {
@@ -7398,12 +7398,12 @@
       "id": 229,
       "numero": 229,
       "titulo": "Mi anhelo",
-      "tono": "La ",
+      "tono": "La",
       "compas": null,
       "versiculo": "Juan 17:3",
       "autores": {
-        "musica": "Deivis Novoa ",
-        "letra": "Deivis Novoa "
+        "musica": "Deivis Novoa",
+        "letra": "Deivis Novoa"
       },
       "estrofas": [
         {
@@ -7453,7 +7453,7 @@
         {
           "id": 706,
           "numero": 2,
-          "texto": "Ahora libre en Cristo soy, ya su luz me iluminó,\nhoy mi vida se renueva con su amor.\nGracias doy a mi Señor, mis cadenas quebrantó;\nsoy feliz pues Cristo vive ya en mí.\nHoy contemplo por la fe el porvenir,\nsu promesa es siempre fiel y cumplirá. \n",
+          "texto": "Ahora libre en Cristo soy, ya su luz me iluminó,\nhoy mi vida se renueva con su amor.\nGracias doy a mi Señor, mis cadenas quebrantó;\nsoy feliz pues Cristo vive ya en mí.\nHoy contemplo por la fe el porvenir,\nsu promesa es siempre fiel y cumplirá.\n",
           "tiempo": 0
         }
       ]
@@ -7510,8 +7510,8 @@
       "compas": null,
       "versiculo": "Hebreos 11:27",
       "autores": {
-        "musica": "Carmen Dolores Pérez ",
-        "letra": "Carmen Dolores Pérez "
+        "musica": "Carmen Dolores Pérez",
+        "letra": "Carmen Dolores Pérez"
       },
       "estrofas": [
         {
@@ -7542,7 +7542,7 @@
       "compas": null,
       "versiculo": "Mateo 5:16",
       "autores": {
-        "musica": "Yapci Trujillo ",
+        "musica": "Yapci Trujillo",
         "letra": "José V. Giner"
       },
       "estrofas": [
@@ -7580,8 +7580,8 @@
       "compas": null,
       "versiculo": "Gálatas 3:28",
       "autores": {
-        "musica": "Carmen Dolores Pérez ",
-        "letra": "Carmen Dolores Pérez "
+        "musica": "Carmen Dolores Pérez",
+        "letra": "Carmen Dolores Pérez"
       },
       "estrofas": [
         {
@@ -7721,7 +7721,7 @@
         {
           "id": 731,
           "numero": 1,
-          "texto": "Muchos peligros nos rodean,\nla juventud sin rumbo va;\nmás aflicciones y tristezas, \nmás corrupción, más dolor.\nEs tiempo de actuar y tomar decisiones,\nno dudes más, ¡ven aquí!\n",
+          "texto": "Muchos peligros nos rodean,\nla juventud sin rumbo va;\nmás aflicciones y tristezas,\nmás corrupción, más dolor.\nEs tiempo de actuar y tomar decisiones,\nno dudes más, ¡ven aquí!\n",
           "tiempo": 0
         },
         {
@@ -7747,13 +7747,13 @@
         {
           "id": 735,
           "numero": 0,
-          "texto": "Mira mi aflicción y líbrame\nporque de tu ley yo no me olvidé.\nDefiende mi causa y redímeme,\nvivifícame con tu poder.\nMira mi aflicción y líbrame\nporque de tu ley yo no me olvidé.\nMuchas son tus misericordias, \n¡oh, Jehová, ¡ayúdame!\n",
+          "texto": "Mira mi aflicción y líbrame\nporque de tu ley yo no me olvidé.\nDefiende mi causa y redímeme,\nvivifícame con tu poder.\nMira mi aflicción y líbrame\nporque de tu ley yo no me olvidé.\nMuchas son tus misericordias,\n¡oh, Jehová, ¡ayúdame!\n",
           "tiempo": 0
         },
         {
           "id": 734,
           "numero": 1,
-          "texto": " En el momento en que creí,\nyo entendí que tu ley era lo mejor\nque había para mí.\nLa ley es perfecta y refleja el carácter \nde nuestro Señor;\nElla nos muestra el amor que Dios\nnos da a ti y a mí.\n",
+          "texto": "En el momento en que creí,\nyo entendí que tu ley era lo mejor\nque había para mí.\nLa ley es perfecta y refleja el carácter\nde nuestro Señor;\nElla nos muestra el amor que Dios\nnos da a ti y a mí.\n",
           "tiempo": 0
         },
         {
@@ -7767,7 +7767,7 @@
     {
       "id": 240,
       "numero": 240,
-      "titulo": "Soy vencedor ",
+      "titulo": "Soy vencedor",
       "tono": "La",
       "compas": null,
       "versiculo": "1 Corintios 15:57",
@@ -7875,7 +7875,7 @@
         {
           "id": 747,
           "numero": 0,
-          "texto": "Toma mi vida, oh Señor, \nen tus brazos quiero estar,\ndame calor y dirección \npara hacer tu voluntad.\nQue tu Espíritu, Señor, \nmi alma pueda transformar\ny ser testigo de tu obra en mi caminar.\n",
+          "texto": "Toma mi vida, oh Señor,\nen tus brazos quiero estar,\ndame calor y dirección\npara hacer tu voluntad.\nQue tu Espíritu, Señor,\nmi alma pueda transformar\ny ser testigo de tu obra en mi caminar.\n",
           "tiempo": 0
         },
         {
@@ -7900,8 +7900,8 @@
       "compas": null,
       "versiculo": "Santiago 1:23-25",
       "autores": {
-        "musica": "Ismael Correa ",
-        "letra": "Ismael Correa "
+        "musica": "Ismael Correa",
+        "letra": "Ismael Correa"
       },
       "estrofas": [
         {
@@ -7927,7 +7927,7 @@
     {
       "id": 245,
       "numero": 245,
-      "titulo": "Marcados por Dios ",
+      "titulo": "Marcados por Dios",
       "tono": "Sol",
       "compas": null,
       "versiculo": "Deuteronomio 11:18",
@@ -7971,19 +7971,19 @@
         {
           "id": 757,
           "numero": -1,
-          "texto": "Yo sé que esta luz \nque ilumina la senda de mi vida \neres tú, Señor, eres tú, Señor.  \n",
+          "texto": "Yo sé que esta luz\nque ilumina la senda de mi vida\neres tú, Señor, eres tú, Señor.\n",
           "tiempo": 0
         },
         {
           "id": 755,
           "numero": 1,
-          "texto": "Siempre te busqué\npor las sendas anchas de este mundo,\ny no estabas tú, y no estabas tú.\nDonde está el odio no vivías tú,\ndonde está la guerra no estabas tú, \ndonde hay mentira, Señor, no morabas tú,\na los que hacen daño no conoces tú.\n",
+          "texto": "Siempre te busqué\npor las sendas anchas de este mundo,\ny no estabas tú, y no estabas tú.\nDonde está el odio no vivías tú,\ndonde está la guerra no estabas tú,\ndonde hay mentira, Señor, no morabas tú,\na los que hacen daño no conoces tú.\n",
           "tiempo": 0
         },
         {
           "id": 756,
           "numero": 2,
-          "texto": "Un día busqué\npor la senda angosta de la vida, \nallí te encontré, allí te encontré. \nDonde se honra tu ley, allí moras tú, \nen los que te buscan, te encuentras tú, \nen los que sufren, Señor, allí sufres tú, \nen la gente que ama te deleitas tú. \n",
+          "texto": "Un día busqué\npor la senda angosta de la vida,\nallí te encontré, allí te encontré.\nDonde se honra tu ley, allí moras tú,\nen los que te buscan, te encuentras tú,\nen los que sufren, Señor, allí sufres tú,\nen la gente que ama te deleitas tú.\n",
           "tiempo": 0
         }
       ]
@@ -8016,8 +8016,8 @@
       "compas": null,
       "versiculo": "Apocalipsis 2:10",
       "autores": {
-        "musica": "Deivis Novoa ",
-        "letra": "Deivis Novoa "
+        "musica": "Deivis Novoa",
+        "letra": "Deivis Novoa"
       },
       "estrofas": [
         {
@@ -8049,7 +8049,7 @@
         {
           "id": 762,
           "numero": 0,
-          "texto": "No comeré la comida del rey,\nno beberé del vino del rey ,\nmas fiel yo seré con todo mi ser.\n¡No, no, no!\nNo comeré la comida del rey,\nno beberé del vino del rey ,\nmas fiel yo seré con todo mi ser.\n",
+          "texto": "No comeré la comida del rey,\nno beberé del vino del rey,\nmas fiel yo seré con todo mi ser.\n¡No, no, no!\nNo comeré la comida del rey,\nno beberé del vino del rey,\nmas fiel yo seré con todo mi ser.\n",
           "tiempo": 0
         },
         {
@@ -8069,13 +8069,13 @@
     {
       "id": 250,
       "numero": 250,
-      "titulo": "Haz el bien ",
+      "titulo": "Haz el bien",
       "tono": "Mi",
       "compas": null,
       "versiculo": "Lucas 10:30-35",
       "autores": {
-        "musica": "Ismael Correa ",
-        "letra": "Ismael Correa "
+        "musica": "Ismael Correa",
+        "letra": "Ismael Correa"
       },
       "estrofas": [
         {
@@ -8093,7 +8093,7 @@
         {
           "id": 766,
           "numero": 2,
-          "texto": " Un hombre levita que pasaba también,\npor el camino al herido miró.\nPensando en sus asuntos de él se alejó\ny al fin su camino siguió.\nMas un samaritano que pasaba por allí,\nmirando al hombre se estremeció;\nlavó sus heridas y al mesón lo llevó,\nel amor de Dios compartió.\nPor eso…\n",
+          "texto": "Un hombre levita que pasaba también,\npor el camino al herido miró.\nPensando en sus asuntos de él se alejó\ny al fin su camino siguió.\nMas un samaritano que pasaba por allí,\nmirando al hombre se estremeció;\nlavó sus heridas y al mesón lo llevó,\nel amor de Dios compartió.\nPor eso…\n",
           "tiempo": 0
         }
       ]
@@ -8157,7 +8157,7 @@
         {
           "id": 772,
           "numero": 0,
-          "texto": "No hay hombre malo que no pueda cambiar,\nsi cree en Cristo, Él lo transformará.\nQuerido amigo tenemos que confiar,\nde cada Saulo Dios un Pablo hará. \n",
+          "texto": "No hay hombre malo que no pueda cambiar,\nsi cree en Cristo, Él lo transformará.\nQuerido amigo tenemos que confiar,\nde cada Saulo Dios un Pablo hará.\n",
           "tiempo": 0
         },
         {
@@ -8169,7 +8169,7 @@
         {
           "id": 773,
           "numero": 2,
-          "texto": "Fue así que Saulo el gran perseguidor \nfue transformado en fiel predicador,\nserá llamado también apóstol Pablo\npues le llenó el Espíritu de Dios.\n",
+          "texto": "Fue así que Saulo el gran perseguidor\nfue transformado en fiel predicador,\nserá llamado también apóstol Pablo\npues le llenó el Espíritu de Dios.\n",
           "tiempo": 0
         },
         {
@@ -8188,8 +8188,8 @@
       "compas": null,
       "versiculo": "Salmo 51:2",
       "autores": {
-        "musica": "Martín R. Nievas ",
-        "letra": "Martín R. Nievas "
+        "musica": "Martín R. Nievas",
+        "letra": "Martín R. Nievas"
       },
       "estrofas": [
         {
@@ -8214,8 +8214,8 @@
       "compas": null,
       "versiculo": "Mateo 19:14",
       "autores": {
-        "musica": "Ismael Correa ",
-        "letra": "Ismael Correa "
+        "musica": "Ismael Correa",
+        "letra": "Ismael Correa"
       },
       "estrofas": [
         {
@@ -8266,8 +8266,8 @@
       "compas": null,
       "versiculo": "Lucas 15:4-7",
       "autores": {
-        "musica": "Ismael Correa ",
-        "letra": "Ismael Correa "
+        "musica": "Ismael Correa",
+        "letra": "Ismael Correa"
       },
       "estrofas": [
         {
@@ -8279,7 +8279,7 @@
         {
           "id": 782,
           "numero": 1,
-          "texto": " El buen pastor sacó a sus 100 ovejas,\njunto a pastos y arroyos las llevó.\nCon tierno amor siempre las pastoreaba\ny a todas las amaba por igual.\nUn día una de ellas sin pensarlo,\nse alejó de su querido y fiel pastor;\ncorriendo muy lejos de su rebaño\npor los montes y colinas se perdió.\n",
+          "texto": "El buen pastor sacó a sus 100 ovejas,\njunto a pastos y arroyos las llevó.\nCon tierno amor siempre las pastoreaba\ny a todas las amaba por igual.\nUn día una de ellas sin pensarlo,\nse alejó de su querido y fiel pastor;\ncorriendo muy lejos de su rebaño\npor los montes y colinas se perdió.\n",
           "tiempo": 0
         },
         {
@@ -8298,8 +8298,8 @@
       "compas": null,
       "versiculo": "Salmo 3:5",
       "autores": {
-        "musica": "Edwin Nataren ",
-        "letra": "Edwin Nataren "
+        "musica": "Edwin Nataren",
+        "letra": "Edwin Nataren"
       },
       "estrofas": [
         {
@@ -8324,8 +8324,8 @@
       "compas": null,
       "versiculo": "Mateo 25:1-13",
       "autores": {
-        "musica": "Ismael Correa ",
-        "letra": "Ismael Correa "
+        "musica": "Ismael Correa",
+        "letra": "Ismael Correa"
       },
       "estrofas": [
         {
@@ -8382,8 +8382,8 @@
       "compas": null,
       "versiculo": "Mateo 7:24-27",
       "autores": {
-        "musica": "Ismael Correa ",
-        "letra": "Ismael Correa "
+        "musica": "Ismael Correa",
+        "letra": "Ismael Correa"
       },
       "estrofas": [
         {
@@ -8408,14 +8408,14 @@
       "compas": null,
       "versiculo": "Juan 15:13",
       "autores": {
-        "musica": "Tiziana Agozzino ",
-        "letra": "Tiziana Agozzino "
+        "musica": "Tiziana Agozzino",
+        "letra": "Tiziana Agozzino"
       },
       "estrofas": [
         {
           "id": 795,
           "numero": 0,
-          "texto": "Nunca te traicionará,\ncon Él puedes contar.\nÉl es tu amigo especial. \n",
+          "texto": "Nunca te traicionará,\ncon Él puedes contar.\nÉl es tu amigo especial.\n",
           "tiempo": 0
         },
         {
@@ -8440,8 +8440,8 @@
       "compas": null,
       "versiculo": "Isaías 58:13",
       "autores": {
-        "musica": "Edison Papamija ",
-        "letra": "Edison Papamija "
+        "musica": "Edison Papamija",
+        "letra": "Edison Papamija"
       },
       "estrofas": [
         {
@@ -8472,8 +8472,8 @@
       "compas": null,
       "versiculo": "2 Pedro 3:13",
       "autores": {
-        "musica": "Julian Guilarte ",
-        "letra": "Julian Guilarte "
+        "musica": "Julian Guilarte",
+        "letra": "Julian Guilarte"
       },
       "estrofas": [
         {
@@ -8504,8 +8504,8 @@
       "compas": null,
       "versiculo": "1 Corintios 15:28",
       "autores": {
-        "musica": "Martín R. Nievas ",
-        "letra": "Martín R. Nievas "
+        "musica": "Martín R. Nievas",
+        "letra": "Martín R. Nievas"
       },
       "estrofas": [
         {
@@ -8530,8 +8530,8 @@
       "compas": null,
       "versiculo": "Mateo 21:28-31",
       "autores": {
-        "musica": "Ismael Correa ",
-        "letra": "Ismael Correa "
+        "musica": "Ismael Correa",
+        "letra": "Ismael Correa"
       },
       "estrofas": [
         {
@@ -8562,8 +8562,8 @@
       "compas": null,
       "versiculo": "1 Juan 4:10",
       "autores": {
-        "musica": "Martín R. Nievas ",
-        "letra": "Martín R. Nievas "
+        "musica": "Martín R. Nievas",
+        "letra": "Martín R. Nievas"
       },
       "estrofas": [
         {
@@ -8588,8 +8588,8 @@
       "compas": null,
       "versiculo": "Lucas 18:9-14",
       "autores": {
-        "musica": "Ismael Correa ",
-        "letra": "Ismael Correa "
+        "musica": "Ismael Correa",
+        "letra": "Ismael Correa"
       },
       "estrofas": [
         {
@@ -8659,13 +8659,13 @@
     {
       "id": 269,
       "numero": 269,
-      "titulo": "Alumbra en este mundo ",
+      "titulo": "Alumbra en este mundo",
       "tono": "Sol",
       "compas": null,
       "versiculo": "Mateo 5:14-16",
       "autores": {
-        "musica": "Ismael Correa ",
-        "letra": "Ismael Correa "
+        "musica": "Ismael Correa",
+        "letra": "Ismael Correa"
       },
       "estrofas": [
         {
@@ -8677,7 +8677,7 @@
         {
           "id": 819,
           "numero": 0,
-          "texto": "“Vosotros sois la luz del mundo”,\ndice el Señor, \n“alumbra en este mundo oscuro, \nen el dolor”.\n“Vosotros sois la luz del mundo”,\ndice el Señor, \n“alumbra en este mundo oscuro,\nen el dolor”.\n",
+          "texto": "“Vosotros sois la luz del mundo”,\ndice el Señor,\n“alumbra en este mundo oscuro,\nen el dolor”.\n“Vosotros sois la luz del mundo”,\ndice el Señor,\n“alumbra en este mundo oscuro,\nen el dolor”.\n",
           "tiempo": 0
         },
         {
@@ -8702,8 +8702,8 @@
       "compas": null,
       "versiculo": "Éxodo 14:21-22",
       "autores": {
-        "musica": "Martín R. Nievas ",
-        "letra": "Martín R. Nievas "
+        "musica": "Martín R. Nievas",
+        "letra": "Martín R. Nievas"
       },
       "estrofas": [
         {
@@ -8734,8 +8734,8 @@
       "compas": null,
       "versiculo": "Mateo 25:14-30",
       "autores": {
-        "musica": "Ismael Correa ",
-        "letra": "Ismael Correa "
+        "musica": "Ismael Correa",
+        "letra": "Ismael Correa"
       },
       "estrofas": [
         {
@@ -8772,14 +8772,14 @@
       "compas": null,
       "versiculo": "Lucas 19:9-10",
       "autores": {
-        "musica": "Tiziana Agozzino ",
-        "letra": "Tiziana Agozzino "
+        "musica": "Tiziana Agozzino",
+        "letra": "Tiziana Agozzino"
       },
       "estrofas": [
         {
           "id": 829,
           "numero": 1,
-          "texto": " Se subió a un árbol para ver a Jesús,\nse subió a un árbol para ver a Jesús.\nSe subió a un árbol para ver a Jesús,\nsubió sin tardar y a Jesús pudo avistar.\n",
+          "texto": "Se subió a un árbol para ver a Jesús,\nse subió a un árbol para ver a Jesús.\nSe subió a un árbol para ver a Jesús,\nsubió sin tardar y a Jesús pudo avistar.\n",
           "tiempo": 0
         },
         {
@@ -8863,7 +8863,7 @@
     {
       "id": 275,
       "numero": 275,
-      "titulo": "Josué fue a Jericó\t",
+      "titulo": "Josué fue a Jericó",
       "tono": "Do",
       "compas": null,
       "versiculo": "Josué 6:20",
@@ -8894,8 +8894,8 @@
       "compas": null,
       "versiculo": "1 Samuel 16:7",
       "autores": {
-        "musica": "Edison Papamija ",
-        "letra": "Edison Papamija "
+        "musica": "Edison Papamija",
+        "letra": "Edison Papamija"
       },
       "estrofas": [
         {
@@ -8913,7 +8913,7 @@
         {
           "id": 842,
           "numero": 2,
-          "texto": "Frente a Goliat, un fuerte paladín,\nestaba el joven llamado David.\nCinco piedritas puso en su zurrón,\nen nombre de Dios dijo: “Vengo a ti”.\nLa piedra giró, mató a Goliat, \nJehová hoy te dice: “Ven, sígueme a mí,\nmira al joven David: \ncon sus bellas palabras, cuidando las ovejas, \ntú debes tener:\n",
+          "texto": "Frente a Goliat, un fuerte paladín,\nestaba el joven llamado David.\nCinco piedritas puso en su zurrón,\nen nombre de Dios dijo: “Vengo a ti”.\nLa piedra giró, mató a Goliat,\nJehová hoy te dice: “Ven, sígueme a mí,\nmira al joven David:\ncon sus bellas palabras, cuidando las ovejas,\ntú debes tener:\n",
           "tiempo": 0
         }
       ]
@@ -8933,7 +8933,7 @@
         {
           "id": 843,
           "numero": 1,
-          "texto": "Mentiras, malas palabras, peleas y mucho más,\ntodas esas maldades las hago cada vez más.\nPerdón, perdón, Señor, por mis pecados, \n¡gracias doy a Dios ser perdonado!\n",
+          "texto": "Mentiras, malas palabras, peleas y mucho más,\ntodas esas maldades las hago cada vez más.\nPerdón, perdón, Señor, por mis pecados,\n¡gracias doy a Dios ser perdonado!\n",
           "tiempo": 0
         },
         {
@@ -8959,13 +8959,13 @@
         {
           "id": 846,
           "numero": 0,
-          "texto": "Quiero servir y aprender y mi talento activar,\nquiero a todos con su luz iluminar.\nQuiero reír y ser feliz, y todo esto compartir,\nquiero que puedan ver en mí a mi Jesús. \n",
+          "texto": "Quiero servir y aprender y mi talento activar,\nquiero a todos con su luz iluminar.\nQuiero reír y ser feliz, y todo esto compartir,\nquiero que puedan ver en mí a mi Jesús.\n",
           "tiempo": 0
         },
         {
           "id": 845,
           "numero": 1,
-          "texto": " En Hebrón una ciudad de refugio encontré,\ndonde mi imaginación puede alto volar.\nMi hogar, escuela es donde hay tanto por hacer.\nUna historia, una lección, Dios te pido inspiración.\n",
+          "texto": "En Hebrón una ciudad de refugio encontré,\ndonde mi imaginación puede alto volar.\nMi hogar, escuela es donde hay tanto por hacer.\nUna historia, una lección, Dios te pido inspiración.\n",
           "tiempo": 0
         },
         {
@@ -8980,12 +8980,12 @@
       "id": 279,
       "numero": 279,
       "titulo": "Si amas a Jesús",
-      "tono": "Do ",
+      "tono": "Do",
       "compas": null,
       "versiculo": "1 Juan 2:6",
       "autores": {
-        "musica": "Martín R. Nievas ",
-        "letra": "Martín R. Nievas "
+        "musica": "Martín R. Nievas",
+        "letra": "Martín R. Nievas"
       },
       "estrofas": [
         {
@@ -9004,8 +9004,8 @@
       "compas": null,
       "versiculo": "Juan 14:2",
       "autores": {
-        "musica": "Julian Guilarte ",
-        "letra": "Julian Guilarte "
+        "musica": "Julian Guilarte",
+        "letra": "Julian Guilarte"
       },
       "estrofas": [
         {
@@ -9023,13 +9023,13 @@
         {
           "id": 851,
           "numero": 2,
-          "texto": "Jesús, el Rey, te da la bienvenida\n¡qué gozo encontrarse allá con Él!\nY con todos los niños de la tierra \nsalvados para siempre por Jesús.\n",
+          "texto": "Jesús, el Rey, te da la bienvenida\n¡qué gozo encontrarse allá con Él!\nY con todos los niños de la tierra\nsalvados para siempre por Jesús.\n",
           "tiempo": 0
         },
         {
           "id": 852,
           "numero": 3,
-          "texto": "En esa gran mansión contemplaremos \nlos ángeles que aquí nos protegieron.\nY a nuestro Redentor el Rey de gloria\nque vino a morir por ti y por mí.\n",
+          "texto": "En esa gran mansión contemplaremos\nlos ángeles que aquí nos protegieron.\nY a nuestro Redentor el Rey de gloria\nque vino a morir por ti y por mí.\n",
           "tiempo": 0
         }
       ]
@@ -9062,8 +9062,8 @@
       "compas": null,
       "versiculo": "Juan 1:29",
       "autores": {
-        "musica": "Julian Guilarte ",
-        "letra": "Julian Guilarte "
+        "musica": "Julian Guilarte",
+        "letra": "Julian Guilarte"
       },
       "estrofas": [
         {
@@ -9101,7 +9101,7 @@
         {
           "id": 857,
           "numero": 1,
-          "texto": "Dios te dice: “camina, camina a mi lado;\ncamina, camina a mi lado”.\nPorque Él es Dios de amor,\na su Hijo Él entregó \npara morir en una cruz por ti, por mí.\nDios te dice: camina, camina a mi lado;\ncamina, camina a mi lado”.\nJesús te hace hoy una invitación\na que le entregues todo tu corazón,\ncorazón, corazón, corazón.\n",
+          "texto": "Dios te dice: “camina, camina a mi lado;\ncamina, camina a mi lado”.\nPorque Él es Dios de amor,\na su Hijo Él entregó\npara morir en una cruz por ti, por mí.\nDios te dice: camina, camina a mi lado;\ncamina, camina a mi lado”.\nJesús te hace hoy una invitación\na que le entregues todo tu corazón,\ncorazón, corazón, corazón.\n",
           "tiempo": 0
         },
         {
@@ -9120,8 +9120,8 @@
       "compas": null,
       "versiculo": "Proverbios 23:26",
       "autores": {
-        "musica": "Martín R. Nievas ",
-        "letra": "Martín R. Nievas "
+        "musica": "Martín R. Nievas",
+        "letra": "Martín R. Nievas"
       },
       "estrofas": [
         {
@@ -9146,8 +9146,8 @@
       "compas": null,
       "versiculo": "Hechos 13:47",
       "autores": {
-        "musica": "Martín R. Nievas ",
-        "letra": "Martín R. Nievas "
+        "musica": "Martín R. Nievas",
+        "letra": "Martín R. Nievas"
       },
       "estrofas": [
         {
@@ -9166,8 +9166,8 @@
       "compas": null,
       "versiculo": "Mateo 19:14",
       "autores": {
-        "musica": "Julian Guilarte ",
-        "letra": "Julian Guilarte "
+        "musica": "Julian Guilarte",
+        "letra": "Julian Guilarte"
       },
       "estrofas": [
         {
@@ -9230,8 +9230,8 @@
       "compas": null,
       "versiculo": "1 Juan 4:16",
       "autores": {
-        "musica": "Julian Guilarte ",
-        "letra": "Julian Guilarte "
+        "musica": "Julian Guilarte",
+        "letra": "Julian Guilarte"
       },
       "estrofas": [
         {
@@ -9257,7 +9257,7 @@
     {
       "id": 289,
       "numero": 289,
-      "titulo": "Entrad por la puerta estrecha ",
+      "titulo": "Entrad por la puerta estrecha",
       "tono": "Mi",
       "compas": null,
       "versiculo": "Mateo 7:13,14",
@@ -9288,8 +9288,8 @@
       "compas": null,
       "versiculo": "Salmo 40:8",
       "autores": {
-        "musica": "Julian Guilarte ",
-        "letra": "Julian Guilarte "
+        "musica": "Julian Guilarte",
+        "letra": "Julian Guilarte"
       },
       "estrofas": [
         {
@@ -9314,8 +9314,8 @@
       "compas": null,
       "versiculo": "Habacuc 2:20",
       "autores": {
-        "musica": "Julian Guilarte ",
-        "letra": "Julian Guilarte "
+        "musica": "Julian Guilarte",
+        "letra": "Julian Guilarte"
       },
       "estrofas": [
         {
@@ -9352,8 +9352,8 @@
       "compas": null,
       "versiculo": "Salmos 143:10",
       "autores": {
-        "musica": "Yapci Trujillo ",
-        "letra": "Yapci Trujillo "
+        "musica": "Yapci Trujillo",
+        "letra": "Yapci Trujillo"
       },
       "estrofas": [
         {
@@ -9365,7 +9365,7 @@
         {
           "id": 879,
           "numero": 1,
-          "texto": "Obra en mí Señor \ncomo en Pedro, Jeremías o David.\nCámbiame Jesús, \ny no dejes que me aparte de la Vid.\nObra en mí Señor, \ny que todos puedan ver tu libertad;\nobra en mí Señor, \npara cumplir tu voluntad.\n",
+          "texto": "Obra en mí Señor\ncomo en Pedro, Jeremías o David.\nCámbiame Jesús,\ny no dejes que me aparte de la Vid.\nObra en mí Señor,\ny que todos puedan ver tu libertad;\nobra en mí Señor,\npara cumplir tu voluntad.\n",
           "tiempo": 0
         },
         {
@@ -9390,8 +9390,8 @@
       "compas": null,
       "versiculo": "1 Timoteo 2:5",
       "autores": {
-        "musica": "Martín R. Nievas ",
-        "letra": "Martín R. Nievas "
+        "musica": "Martín R. Nievas",
+        "letra": "Martín R. Nievas"
       },
       "estrofas": [
         {
@@ -9405,13 +9405,13 @@
     {
       "id": 294,
       "numero": 294,
-      "titulo": "Tanto amor ",
+      "titulo": "Tanto amor",
       "tono": "La",
       "compas": null,
       "versiculo": "Efesios 3:17-19",
       "autores": {
-        "musica": "Yapci Trujillo ",
-        "letra": "Yapci Trujillo "
+        "musica": "Yapci Trujillo",
+        "letra": "Yapci Trujillo"
       },
       "estrofas": [
         {
@@ -9455,7 +9455,7 @@
         {
           "id": 889,
           "numero": 0,
-          "texto": "Rescata a tu prójimo, extiende la mano,\nCristo dio el ejemplo al morir por ti.\n¡Somos rescatistas, el líder es Jesús! \n¡Somos rescatistas, \n¡demostremos nuestra fe!\n",
+          "texto": "Rescata a tu prójimo, extiende la mano,\nCristo dio el ejemplo al morir por ti.\n¡Somos rescatistas, el líder es Jesús!\n¡Somos rescatistas,\n¡demostremos nuestra fe!\n",
           "tiempo": 0
         },
         {
@@ -9486,8 +9486,8 @@
       "compas": null,
       "versiculo": "Mateo 11:28",
       "autores": {
-        "musica": "Yapci Trujillo ",
-        "letra": "Yapci Trujillo "
+        "musica": "Yapci Trujillo",
+        "letra": "Yapci Trujillo"
       },
       "estrofas": [
         {
@@ -9499,7 +9499,7 @@
         {
           "id": 892,
           "numero": 1,
-          "texto": " Si sientes que en tu vida existe un vacío\nque nada en este mundo puede llenar,\nsi llevas mucho ya buscando el camino, \nno pierdas la esperanza\npues Dios te ayudará.\nen cada lucha Él te sostendrá.\n",
+          "texto": "Si sientes que en tu vida existe un vacío\nque nada en este mundo puede llenar,\nsi llevas mucho ya buscando el camino,\nno pierdas la esperanza\npues Dios te ayudará.\nen cada lucha Él te sostendrá.\n",
           "tiempo": 0
         },
         {
@@ -9647,19 +9647,19 @@
         {
           "id": 906,
           "numero": 1,
-          "texto": "Cabizbajos, preocupados,\ncaminaban hacia Emaús,\ncomentando lo ocurrido\naquellos pasados días con Jesús.\nProseguían tristemente\nsu viaje hacía Emaús,\nla duda les embargaba\ny las lágrimas rodaron sin querer.\nSin fe, sin fe, \ny su esperanza perdida,\ncon sus ojos velados, \nla tristeza viene y va.\nSin fe, sin fe, \ny su esperanza perdida, \ncon sus ojos velados, \nla tristeza viene y va.\n",
+          "texto": "Cabizbajos, preocupados,\ncaminaban hacia Emaús,\ncomentando lo ocurrido\naquellos pasados días con Jesús.\nProseguían tristemente\nsu viaje hacía Emaús,\nla duda les embargaba\ny las lágrimas rodaron sin querer.\nSin fe, sin fe,\ny su esperanza perdida,\ncon sus ojos velados,\nla tristeza viene y va.\nSin fe, sin fe,\ny su esperanza perdida,\ncon sus ojos velados,\nla tristeza viene y va.\n",
           "tiempo": 0
         },
         {
           "id": 907,
           "numero": 2,
-          "texto": "Un extraño se les une, \ntan absortos estaban que\nellos no le conocieron \ny continuaron su plática con él:\n“Le creímos y esperamos \nla salvación de Israel,\npero hace ya tres días\nque en el monte del Calvario murió Él”.\nTal vez, tal vez,\na ti te pasa lo mismo,\ncaminas por la vida \nsin esperanza ni fe.\nTal vez, tal vez, a ti te pasa lo mismo,\ncaminas por la vida \nsin esperanza ni fe.\n",
+          "texto": "Un extraño se les une,\ntan absortos estaban que\nellos no le conocieron\ny continuaron su plática con él:\n“Le creímos y esperamos\nla salvación de Israel,\npero hace ya tres días\nque en el monte del Calvario murió Él”.\nTal vez, tal vez,\na ti te pasa lo mismo,\ncaminas por la vida\nsin esperanza ni fe.\nTal vez, tal vez, a ti te pasa lo mismo,\ncaminas por la vida\nsin esperanza ni fe.\n",
           "tiempo": 0
         },
         {
           "id": 908,
           "numero": 3,
-          "texto": "El extraño les recuerda \nprofecías de su buen Rey\nEn las cuales se decía\nque todo esto iba un día a acontecer.\nY sus mentes se iluminan \nrecobrando su poca fe,\nreflexionan y se alegran, \nahora tienen motivos para creer.\nCon Él, con Él, recobraron su alegría,\nsu corazón ardía con el amor de Jesús.\nCon Él, con Él, recobraron su alegría,\nsu corazón ardía con el amor de Jesús.\nY tú, y tú, caminante de Emaús,\nno olvides que a tu lado\ncamina Cristo Jesús.\nTe ayudará.\n",
+          "texto": "El extraño les recuerda\nprofecías de su buen Rey\nEn las cuales se decía\nque todo esto iba un día a acontecer.\nY sus mentes se iluminan\nrecobrando su poca fe,\nreflexionan y se alegran,\nahora tienen motivos para creer.\nCon Él, con Él, recobraron su alegría,\nsu corazón ardía con el amor de Jesús.\nCon Él, con Él, recobraron su alegría,\nsu corazón ardía con el amor de Jesús.\nY tú, y tú, caminante de Emaús,\nno olvides que a tu lado\ncamina Cristo Jesús.\nTe ayudará.\n",
           "tiempo": 0
         }
       ]
@@ -9672,8 +9672,8 @@
       "compas": null,
       "versiculo": "Isaiah 11:6",
       "autores": {
-        "musica": "Yapci Trujillo ",
-        "letra": "Yapci Trujillo "
+        "musica": "Yapci Trujillo",
+        "letra": "Yapci Trujillo"
       },
       "estrofas": [
         {
@@ -9711,7 +9711,7 @@
         {
           "id": 912,
           "numero": 1,
-          "texto": "Come unto Me, all ye that labor \nAnd are heavy laden,\nAll ye that labor and are heavy laden, \nAnd I will give you rest.\nTake My yoke upon you, \nAnd learn of Me;\nFor I am meek and lowly in heart: \nAnd ye shall find rest unto your souls.\nMatthew eleven twenty-eight and twenty nine.\n",
+          "texto": "Come unto Me, all ye that labor\nAnd are heavy laden,\nAll ye that labor and are heavy laden,\nAnd I will give you rest.\nTake My yoke upon you,\nAnd learn of Me;\nFor I am meek and lowly in heart:\nAnd ye shall find rest unto your souls.\nMatthew eleven twenty-eight and twenty nine.\n",
           "tiempo": 0
         }
       ]
@@ -9719,7 +9719,7 @@
     {
       "id": 304,
       "numero": 304,
-      "titulo": "Life’s Journey ",
+      "titulo": "Life’s Journey",
       "tono": "La",
       "compas": null,
       "versiculo": "Psalm 31:14,15",
@@ -9756,8 +9756,8 @@
       "compas": null,
       "versiculo": "Psalm 143:10",
       "autores": {
-        "musica": "Yapci Trujillo ",
-        "letra": "Yapci Trujillo "
+        "musica": "Yapci Trujillo",
+        "letra": "Yapci Trujillo"
       },
       "estrofas": [
         {
@@ -9781,7 +9781,7 @@
         {
           "id": 920,
           "numero": 3,
-          "texto": "Work in me oh Lord,\nMay this world never depart me from your love.\nStay by me my God,\nWhen the deepest darkness tries to blind my way.\nWhen I go stray, \nGive me humbleness to recognize my wrong.\nWork in me oh Lord, \nTo be obedient all my days.\n",
+          "texto": "Work in me oh Lord,\nMay this world never depart me from your love.\nStay by me my God,\nWhen the deepest darkness tries to blind my way.\nWhen I go stray,\nGive me humbleness to recognize my wrong.\nWork in me oh Lord,\nTo be obedient all my days.\n",
           "tiempo": 0
         }
       ]
@@ -9826,8 +9826,8 @@
       "compas": null,
       "versiculo": "Philippians 4:13",
       "autores": {
-        "musica": "Yapci Trujillo ",
-        "letra": "Yapci Trujillo "
+        "musica": "Yapci Trujillo",
+        "letra": "Yapci Trujillo"
       },
       "estrofas": [
         {
@@ -9877,7 +9877,7 @@
         {
           "id": 928,
           "numero": 1,
-          "texto": "In Hebron I can find\nA refuge just for me,\nWhere my creativity \nCan fly up so high.\nMy home school is a place\nWhere I learn so many things.\nIn each lesson that I do,\nOh dear Father bless me.\n",
+          "texto": "In Hebron I can find\nA refuge just for me,\nWhere my creativity\nCan fly up so high.\nMy home school is a place\nWhere I learn so many things.\nIn each lesson that I do,\nOh dear Father bless me.\n",
           "tiempo": 0
         },
         {
@@ -9973,7 +9973,7 @@
         {
           "id": 938,
           "numero": 0,
-          "texto": "In just a moment’s time\nWe'll see the greatest King,\nHis majestic beauty and unending love He’ll bring.\nIn just a moment’s time \nTears will be no more\nAnd then He will present us to the God of glory.\nIn just a moment’s time redemption’s drawing nigh\nAnd Lord, prepare your people, send your Spirit down,\nWe pray to you, Oh Lord.\n",
+          "texto": "In just a moment’s time\nWe'll see the greatest King,\nHis majestic beauty and unending love He’ll bring.\nIn just a moment’s time\nTears will be no more\nAnd then He will present us to the God of glory.\nIn just a moment’s time redemption’s drawing nigh\nAnd Lord, prepare your people, send your Spirit down,\nWe pray to you, Oh Lord.\n",
           "tiempo": 0
         },
         {
@@ -9998,8 +9998,8 @@
       "compas": null,
       "versiculo": "Hebrews 6:19",
       "autores": {
-        "musica": "Damaris Hunger ",
-        "letra": "Damaris Hunger "
+        "musica": "Damaris Hunger",
+        "letra": "Damaris Hunger"
       },
       "estrofas": [
         {
@@ -10089,7 +10089,7 @@
         {
           "id": 947,
           "numero": 1,
-          "texto": "My God we thank Thee for this day,\nTo Thee we sing our praise. \nIn time of storm and in time of peace,\nTo Thee we sing, to Thee we praise.\n",
+          "texto": "My God we thank Thee for this day,\nTo Thee we sing our praise.\nIn time of storm and in time of peace,\nTo Thee we sing, to Thee we praise.\n",
           "tiempo": 0
         },
         {
@@ -10135,7 +10135,7 @@
     {
       "id": 317,
       "numero": 317,
-      "titulo": "¿Mba’e Eha’aro?\r\n(Qué estás esperando?)\r\n",
+      "titulo": "¿Mba’e Eha’aro? (Qué estás esperando?)",
       "tono": "Re",
       "compas": null,
       "versiculo": "Salmo 39:7",
